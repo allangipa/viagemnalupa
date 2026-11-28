@@ -92,6 +92,11 @@ COBRAM = [
     ("Miami", "miami/quanto-custa", "Impostos sobre a diária e resort fee", "13% a 14%",
      "A diária publicada não inclui os impostos nem a resort fee diária.",
      ["some de 13% a 14% de impostos e a resort fee diária"]),
+    ("Tóquio", "toquio/quanto-custa", "Taxa de hospedagem e taxa de saída do Japão", "¥ 100 ou ¥ 200 por noite",
+     "Por pessoa, conforme a diária; isenta abaixo de ¥ 10.000. Vira 3% da diária em abril de 2027, segundo a "
+     "proposta oficial e a imprensa. À parte, a taxa de saída do país, ¥ 3.000, vem na passagem.",
+     ["Isenta abaixo de ¥ 10.000 de diária por pessoa; ¥ 100 até ¥ 15.000; ¥ 200 acima",
+      "Vira 3% da diária em abril de 2027", "de ¥ 1.000 para ¥ 3.000 em 1º/7/2026"]),
 ]
 
 NAO_COBRAM = [
@@ -182,7 +187,7 @@ def main(aplica):
     perguntas = [
         ("Quais destinos cobram taxa de turista?",
          "Entre os destinos deste site: Fernando de Noronha, Bonito, Jericoacoara e Maragogi no Brasil; Machu "
-         "Picchu, Lisboa, Porto, Barcelona, Paris, Roma, Aruba e Miami no exterior. O valor e a regra de cada um "
+         "Picchu, Lisboa, Porto, Barcelona, Paris, Roma, Aruba, Miami e Tóquio no exterior. O valor e a regra de cada um "
          "estão na tabela desta página."),
         ("A taxa turística vem no preço da reserva do hotel?",
          "Em geral, não. Em Lisboa, no Porto e em Paris ela é paga no alojamento, na chegada ou na saída, por "
