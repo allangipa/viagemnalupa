@@ -71,6 +71,27 @@ PAGINAS = [
      "Bariloche", "em Bariloche", "de Bariloche"),
     ("gramado", "snowland", "snowland", "Snowland", "do Snowland", "Gramado", "em Gramado", "de Gramado"),
     ("paris", "torre-eiffel", "torre-eiffel", "Torre Eiffel", "da Torre Eiffel", "Paris", "em Paris", "de Paris"),
+    # Terceira leva (05/12/2026).
+    ("paris", "versalhes", "versalhes", "Versalhes", "do Palácio de Versalhes", "Paris", "em Paris", "de Paris"),
+    ("paris", "catacumbas", "catacumbas", "Catacumbas", "das Catacumbas de Paris", "Paris", "em Paris", "de Paris"),
+    ("londres", "london-eye", "london-eye", "London Eye", "da London Eye", "Londres", "em Londres", "de Londres"),
+    ("londres", "abadia-westminster", "abadia-de-westminster", "Abadia de Westminster", "da Abadia de Westminster", "Londres", "em Londres", "de Londres"),
+    ("barcelona", "casa-batllo", "casa-batllo", "Casa Batlló", "da Casa Batlló", "Barcelona", "em Barcelona", "de Barcelona"),
+    ("madri", "museo-del-prado", "museu-do-prado", "Museu do Prado", "do Museu do Prado", "Madri", "em Madri", "de Madri"),
+    ("madri", "palacio-real", "palacio-real", "Palácio Real", "do Palácio Real de Madri", "Madri", "em Madri", "de Madri"),
+    ("roma", "galleria-borghese", "galleria-borghese", "Galleria Borghese", "da Galleria Borghese", "Roma", "em Roma", "de Roma"),
+    ("lisboa", "mosteiro-jeronimos", "mosteiro-dos-jeronimos", "Mosteiro dos Jerónimos", "do Mosteiro dos Jerónimos", "Lisboa", "em Lisboa", "de Lisboa"),
+    ("lisboa", "torre-de-belem", "torre-de-belem", "Torre de Belém", "da Torre de Belém", "Lisboa", "em Lisboa", "de Lisboa"),
+    ("nova-york", "empire", "empire-state", "Empire State", "do Empire State Building", "Nova York", "em Nova York", "de Nova York"),
+    ("nova-york", "liberdade", "estatua-da-liberdade", "Estátua da Liberdade", "da Estátua da Liberdade", "Nova York", "em Nova York", "de Nova York"),
+    ("cancun", "chichen-itza", "chichen-itza", "Chichén Itzá", "de Chichén Itzá", "Cancún", "em Cancún", "de Cancún"),
+    ("cancun", "tulum", "tulum", "Tulum", "de Tulum", "Cancún", "em Cancún", "de Cancún"),
+    ("porto", "livraria-lello", "livraria-lello", "Livraria Lello", "da Livraria Lello", "Porto", "no Porto", "do Porto"),
+    ("cidade-do-cabo", "table-mountain", "table-mountain", "Table Mountain", "do bondinho da Table Mountain", "Cidade do Cabo", "na Cidade do Cabo", "da Cidade do Cabo"),
+    ("gramado", "mini-mundo", "mini-mundo", "Mini Mundo", "do Mini Mundo", "Gramado", "em Gramado", "de Gramado"),
+    ("granada", "catedral", "catedral", "Catedral", "da Catedral de Granada", "Granada", "em Granada", "de Granada"),
+    ("cancun", "xcaret", "xcaret", "Xcaret", "do Xcaret", "Cancún", "em Cancún", "de Cancún"),
+    ("santiago", "sky-costanera", "sky-costanera", "Sky Costanera", "do Sky Costanera", "Santiago", "em Santiago", "de Santiago"),
 ]
 
 # METRO E TRANSPORTE (05/12/2026). Mesmo gerador, duas diferencas:
@@ -155,7 +176,8 @@ def frases(t, n=2, teto=320):
     """As primeiras frases de um campo, sem etiqueta, para a resposta curta."""
     # etiqueta seguida de minuscula ("Fonte nao oficial este e o unico...") e
     # ressalva da frase: fica, com dois-pontos. As outras saem.
-    t = re.sub(r'<span class="flag">(.*?)</span>\s*(?=[a-zà-ú])', r"\1: ", t)
+    t = re.sub(r'<span class="flag">(.*?)</span>\s*(?=(?:<[^>]+>)*[a-zà-ú])', r"\1: ", t)
+    t = re.sub(r'<span class="flag">(.*?)</span>(?=\s*:)', r"\1", t)
     t = re.sub(r'<span class="flag">.*?</span>', "", t)
     partes = []
     for linha in t.split("<br>"):
