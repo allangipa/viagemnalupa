@@ -137,10 +137,11 @@ ROTEIROS = {
               "Vila de Natal · até 21h · grátis"]),
 
             ("Sexta — a Snowland de manhã e o Museu de Cera à tarde",
-             "<b>Snowland às 10h</b>, quando abre: <b>a partir de R$ 144,50</b> numa "
-             "quinta de média temporada, com o kit de botas, calça, jaqueta e luvas "
-             "incluído — e o preço muda com a data, em quatro temporadas: <b>de 6 a 23 de "
-             "dezembro de 2026, alta temporada, parte de R$ 164,50</b>. Meia e "
+             "<b>Snowland às 10h</b>, quando abre: <b>a partir de R$ 164,50</b> na alta "
+             "temporada — de 6 a 23 de dezembro de 2026 e de 1º a 15 de janeiro de 2027 —, "
+             "com o kit de botas, calça, jaqueta e luvas incluído. O preço muda com a "
+             "data, em quatro temporadas: <b>na média, parte de R$ 144,50; de 24 a 31 de "
+             "dezembro, super temporada, de R$ 184,50</b>. Na média temporada, meia e "
              "morador da serra: R$ 86,70, com documento original. <b>A bilheteria não "
              "tem o desconto de compra antecipada</b>: compre antes. À tarde, de volta à "
              "Av. das Hortênsias, o <b>Dreamland Museu de Cera</b> a partir de "
@@ -148,7 +149,7 @@ ROTEIROS = {
              "partir de R$ 219,99, só compensa a partir da terceira. <b>Às 15h de sexta "
              "há a Parada de Natal</b> na Borges de Medeiros — de graça, se der para "
              "encaixar.",
-             ["Snowland · desde R$ 144,50 · 10h–17h",
+             ["Snowland · desde R$ 164,50 na alta · 10h–17h",
               "Kit de roupas incluído",
               "Bilheteria sem desconto antecipado",
               "Museu de Cera · desde R$ 89,99",

@@ -75,14 +75,15 @@ FICHAS = {
              "<b>R$ 67,00</b>. <b>Morador de Canela e Gramado não paga.</b> Se você é do "
              "RS, troque mentalmente esta linha por R$ 67.<br>"
              "Meia de 4 a 12 anos e acima de 60: R$ 67,00. Corajoso e Ousado são à parte."),
-            ("ingresso", 144.50, "Snowland, média temporada", "desde R$ 144,50",
-             "Fonte: loja oficial (ingressos.snowland.com.br), consultada em 18/out/2026 "
-             "para 22/out/2026, quinta, <b>média temporada</b>. Inclui o kit de roupas.<br>"
-             "<span class=\"flag\">É piso</span> o preço muda em quatro temporadas e só "
-             "lemos três: <b>na alta (6 a 23/dez/2026 e 1º a 15/jan/2027), a partir de "
-             "R$ 164,50; na super (24 a 31/dez/2026), R$ 184,50</b>, lidos em "
-             "5/dez/2026. Meia e morador da serra na média: R$ 86,70. Menor de 4 não "
-             "paga.<br>"
+            ("ingresso", 164.50, "Snowland, alta temporada", "desde R$ 164,50",
+             "Fonte: loja oficial (ingressos.snowland.com.br), consultada em 5/dez/2026 "
+             "para 9/dez/2026 e 6/jan/2027, <b>alta temporada</b>: é alta de 6 a 23 de "
+             "dezembro de 2026 e de 1º a 15 de janeiro de 2027. Inclui o kit de roupas.<br>"
+             "<span class=\"flag\">O preço muda com a data</span> são quatro temporadas e "
+             "lemos três: <b>na média (lida para 22/out/2026 e 18/jan/2027), a partir de "
+             "R$ 144,50; na super (24 a 31/dez/2026), R$ 184,50</b>. A ficha soma a alta "
+             "porque é a do Natal Luz. Morador da serra: R$ 98,70 na alta. Menor de 4 "
+             "não paga.<br>"
              "<b>A quarta é o dia que fecha fora da alta:</b> todas as de outubro de "
              "2026 e as de 20 e 27 de janeiro de 2027; em dezembro de 2026 não há dia "
              "fechado."),
