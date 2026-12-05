@@ -89,6 +89,20 @@ def esqueleto(titulo, descricao, url, imagem, alt):
     return C.esqueleto(MOLDE, titulo, descricao, url, imagem, alt)
 
 
+# Tres paginas (quando-ir, aeroporto, onde-ficar) foram apuradas em 23/out/2026,
+# com fontes proprias (tabela de taxi da SMTR, serie de diarias). O molde traz
+# o rodape do guia, de 13/set; aqui a data do rodape passa a ser a da pagina.
+APURADO_OUT = "23 de outubro de 2026"
+
+
+def pe_com_data(pe, data):
+    novo, n = re.subn(r"Preços verificados em \d+ de \w+ de \d{4}",
+                      "Preços verificados em " + data, pe, count=1)
+    if n != 1:
+        sys.exit("PARADO: nao achei a data do rodape no molde")
+    return novo
+
+
 def faq_html(perguntas, sobre="o Cristo Redentor"):
     return C.faq_html(perguntas, sobre)
 
@@ -786,6 +800,7 @@ def quando_ir(guia):
         {"@type": "ListItem", "position": 3, "name": "Rio de Janeiro", "item": SITE + "/destinos/rio-de-janeiro/"},
         {"@type": "ListItem", "position": 4, "name": "Quando ir", "item": url}]}
     cabeca, pe = esqueleto(titulo, descricao, url, img, alt)
+    pe = pe_com_data(pe, APURADO_OUT)
     cabeca = cabeca.replace("</head>", ld(faq_ld(perguntas)) + ld(migalhas) + "</head>", 1)
 
     painel = (
@@ -992,6 +1007,7 @@ def aeroporto(guia):
         {"@type": "ListItem", "position": 3, "name": "Rio de Janeiro", "item": SITE + "/destinos/rio-de-janeiro/"},
         {"@type": "ListItem", "position": 4, "name": "Aeroporto", "item": url}]}
     cabeca, pe = esqueleto(titulo, descricao, url, img, alt)
+    pe = pe_com_data(pe, APURADO_OUT)
     cabeca = cabeca.replace("</head>", ld(faq_ld(perguntas)) + ld(migalhas) + "</head>", 1)
 
     painel = (
@@ -1235,6 +1251,7 @@ def onde_ficar(guia):
         {"@type": "ListItem", "position": 3, "name": "Rio de Janeiro", "item": SITE + "/destinos/rio-de-janeiro/"},
         {"@type": "ListItem", "position": 4, "name": "Onde ficar", "item": url}]}
     cabeca, pe = esqueleto(titulo, descricao, url, img, alt)
+    pe = pe_com_data(pe, APURADO_OUT)
     cabeca = cabeca.replace("</head>", ld(faq_ld(perguntas)) + ld(migalhas) + "</head>", 1)
 
     painel = (
