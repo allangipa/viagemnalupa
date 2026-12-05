@@ -75,6 +75,9 @@ if 'data-cidade="%s"' % slug in calc:
 else:
     roda(os.path.join("_build", "calculadora", "sincroniza.py"), "--aplica")
 roda(os.path.join("_build", "recortes", "comparar.py"), "--aplica")
+# o comparar.py reescreve a pagina inteira e leva embora o WebPage (autor e
+# data) que o schema/editor.py tinha posto la em cima; este segundo passe repoe
+roda(os.path.join("_build", "schema", "editor.py"), "--aplica")
 roda(os.path.join("_build", "cluster", "home.py"), "--aplica")
 r = subprocess.run([sys.executable, "-X", "utf8", os.path.join("_build", "confere", "tudo.py")], cwd=RAIZ,
                    capture_output=True, text=True, encoding="utf-8")
