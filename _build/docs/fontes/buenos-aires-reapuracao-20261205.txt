@@ -1,0 +1,42 @@
+BUENOS AIRES: REAPURACAO DA FICHA, DO GUIA E DO ROTEIRO - 5/dez/2026
+Paginas feitas a mao (nao ha gerador). Tudo lido no navegador, sem login e sem compra.
+A leitura anterior era de 8 e 9/set/2026.
+
+CAMBIO
+- Banco de la Nacion Argentina, https://www.bna.com.ar/Personas, cotizacion billetes de 4/12/2026:
+  Dolar U.S.A compra 1595,00, venta 1645,00. (Divisas: 1612 / 1621.) Usado: 1.645.
+- PTAX de venda do Banco Central do Brasil (API Olinda), fechamento de 4/12/2026: R$ 5,6934.
+- Antes: US$ 1 = ARS 1.530 e R$ 5,1247 (8/9/2026).
+
+LINHAS DA FICHA (ARS)                         set/2026   dez/2026   fonte de dezembro
+Cemiterio da Recoleta, estrangeiro              24.030     27.570   Entradas BA (bilheteria oficial da Cidade),
+                                                                    entradasba.buenosaires.gob.ar/espacios/85
+   residente sem guia 0; residente com guia 6.890; estrangeiro com guia 27.570; seg a dom, 9h as 17h
+Teatro Colon, visita guiada, geral              34.000     37.000   teatrocolon.org.ar/visitas-guiadas/
+   residentes 18.000; jubilados/universitarios residentes 8.000; menores de 7 sem cargo
+Jardin Japones, nao residente                   24.000     24.000   jardinjapones.org.ar (antes: fonte nao oficial)
+   residentes argentinos 8.000
+MALBA, quarta, publico geral                     6.000      7.000   malba.org.ar/visitar/ (antes: fonte nao oficial)
+   demais dias 14.000; estudantes/docentes/jubilados 7.000 (quarta: sem cargo); menores de 5 sem cargo;
+   terca fechado; quarta 11h-20h; demais 12h-20h; 24 e 31/12 fecha as 18h; 25/12 e 1/1 fechado
+Fragata Sarmiento, bono                          1.000      1.000   argentina.gob.ar/armada/museos/buque-presidente-sarmiento
+   "Bono: AR$1000 (mil pesos)- SOLO EFECTIVO"; qui e sex 13h-19h; sab, dom e feriados 12h-19h;
+   fechado seg, ter e com mau tempo; quarta so escolas
+Tienda Leon, Ezeiza <-> Terminal Pellegrini     15.500     16.500   tiendaleon.com (PROMO WEB; "precio de lista" 20.000), por trecho
+Subte, 1 a 20 viagens, SUBE registrada           1.753      1.966   argentina.gob.ar/redsube/tarifas-de-transporte-publico-amba
+   sem registrar 2.536,14 (a pagina nao traz data de vigencia)
+Trem, secao 3 (Retiro-Tigre), SUBE registrada      590        790   mesma pagina; sem registrar 1.580; secao 1 450; secao 2 640
+Colectivo CABA, 0-3 km, SUBE registrada         820,60     996,60   mesma pagina; sem registrar 1.584,59
+Hospedagem (US$ 264, estimativa de abr/2026)     NAO RELIDA
+
+NAO ABRIRAM: buenosaires.gob.ar/subte/tarifas (404) e buenosaires.gob.ar/cementerio-de-la-recoleta (403).
+NAO RELIDOS: secao do dolar blue, recreos de Tigre, Museo de Arte de Tigre, alternativas de traslado
+(Uber, taxi, NEO Bus), horarios dos pontos gratuitos.
+
+CONTA (US$, a ARS 1.645)
+16,76 + 22,49 + 14,59 + 4,26 + 0,61 + 20,06 + 11,95 + 0,96 + 1,21 = 92,89
++ hospedagem 264,00 = 356,89; IOF 3,5% = 12,49; total 369,38 -> US$ 369 (antes US$ 368)
+Em reais: R$ 2.101 (antes R$ 1.886, pelo cambio de setembro).
+
+A CALCULADORA guarda copia manual da tabela de Buenos Aires (a cidade nao esta em PROSA do sincroniza.py):
+a tabela foi copiada da ficha a mao, e o botao "US$ 369" tambem.
