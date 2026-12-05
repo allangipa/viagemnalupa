@@ -42,6 +42,9 @@ A diferenca que torna isso seguro e a mesma da primeira excecao: so
 ACRESCENTA chave ausente. Nunca altera valor escrito, nunca remove nada.
 Se a chave ja estiver la, passa direto. Nao ha redacao humana em risco.
 
+Desde 5/dez/2026 ha uma terceira: o dateModified que ja existe e atualizado
+quando o <lastmod> do sitemap esta a frente dele. E data de maquina, nao texto.
+
 Uso
 ---
     python _build/schema/editor.py            # so mostra
@@ -202,6 +205,16 @@ def main(aplica):
                 if o.get("@type") == "WebPage"]
         if alvo:
             ini, fim, o = alvo[-1]
+            # TERCEIRA EXCECAO (5/dez/2026): a data e o unico valor escrito
+            # que este script troca. Sem isso o dateModified ficava preso no
+            # dia em que foi posto: 94 paginas diziam 25/set com o sitemap
+            # em dezembro. Segue o <lastmod>, e so anda para a frente.
+            if o.get("dateModified") and str(o["dateModified"])[:10] < data:
+                o["dateModified"] = data
+                htm = htm[:ini] + serializa(o) + htm[fim:]
+                conta.append("dateModified -> %s" % data)
+                ini, fim, o = [x for x in blocos_de(htm)
+                               if x[2].get("@type") == "WebPage"][-1]
             htm, pos = acrescenta(htm, ini, fim, o,
                                   {"dateModified": data,
                                    "author": AUTOR,
