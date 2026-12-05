@@ -542,3 +542,17 @@ posto por `relato/instala.py` (está na cadeia do `regera_ficha.py`, antes do ca
 - **Está declarado em `/privacidade/#formulario` e em `/contato/`.** Trocar de serviço de envio
   ou pedir campo novo exige mudar esses dois textos no mesmo commit.
 - Para tirar: `python _build/relato/instala.py --remove --aplica`.
+
+## Série "X tem taxa de turismo?": `cluster/taxa_turismo.py`
+
+Uma página por destino em `/destinos/<slug>/taxa-de-turismo/`, criada em 05/12/2026 a partir do
+levantamento de buscas (`docs/buscas-2026-12-05.md`). Não tem texto próprio por cidade:
+
+- a resposta e o resumo vêm do `recortes/taxas.py` (que confere frases e números contra a ficha);
+- o texto longo é a linha `data-tipo="taxa"` da ficha de custos;
+- a tabela por noites sai de `data-noite` e `data-teto` da mesma linha.
+
+Para pôr uma cidade na série: ela precisa estar no `recortes/taxas.py` e ter a linha de taxa na
+ficha; depois, acrescente as preposições em `CIDADES`. Rode `--aplica` e, em seguida, a cadeia
+(`regera_ficha.py <slug-novo> /dev/null`), porque a página sai com `?v=0`. Não está na cadeia:
+rodá-lo de novo desfaz o que a cadeia pôs na página, como nos outros `paginas.py`.
