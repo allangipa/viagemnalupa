@@ -173,6 +173,25 @@ FICHAS = {
              "<b>Mas registre o que a geografia obriga:</b> Everglades e Zoo Miami ficam "
              "longe e não têm ligação fácil por transporte público. O carro que leva ao "
              "parque é o mesmo que paga os US$ 35 da linha acima."),
+            # Apurado em 5/dez/2026: a composicao dos impostos, que a nota so somava.
+            ("taxa", None, "Impostos sobre a diária do hotel", "12% a 13%, mais a sobretaxa",
+             "Fontes, consultadas em 5/dez/2026: Miami-Dade County, página Convention and "
+             "Tourist Taxes (miamidade.gov), e Florida Department of Revenue "
+             "(floridarevenue.com).<br>"
+             "<b>Miami não tem taxa de turismo por pessoa; tem impostos sobre a "
+             "diária.</b><br>"
+             "<b>6% de imposto estadual sobre vendas</b>, mais <b>6% de impostos do "
+             "condado</b> em hospedagem de até seis meses: 3% de Convention Development Tax, "
+             "2% de Tourist Development Tax e 1% de Professional Sports Facilities Franchise "
+             "Tax.<br>"
+             "<b>Em Miami Beach a conta é outra:</b> os 3% de Convention Development Tax "
+             "mais <b>4% de imposto municipal sobre o quarto</b>, no lugar dos outros "
+             "dois.<br>"
+             "<b>Soma lida em fonte oficial: 12% em Miami e 13% em Miami Beach.</b> Por cima "
+             "ainda incide a sobretaxa de vendas do condado, que a lei da Flórida permite. "
+             "<b>Não lemos a alíquota dela em página oficial</b>: é contando 1% de sobretaxa "
+             "que se chega aos 13% a 14% da linha da hospedagem.<br>"
+             "<b>A resort fee é cobrança do hotel, não imposto.</b> <b>Fora do total.</b>"),
         ],
         "rodape_tabela": ("Valores em dólar, por pessoa, apurados em 29 de setembro de 2026. "
                           "<b>Quatro linhas e os extras da hospedagem estão fora do "

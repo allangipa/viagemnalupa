@@ -74,9 +74,10 @@ CIDADES = {
     "bariloche":     ("Bariloche", "em Bariloche", "de Bariloche"),
     "madri":         ("Madri", "em Madri", "de Madri"),
     "santiago":      ("Santiago", "em Santiago", "de Santiago"),
+    "miami":         ("Miami", "em Miami", "de Miami"),
 }
-# Miami fica de fora: a ficha so tem uma frase sobre os impostos da diaria
-# (13% a 14% e resort fee), dentro da nota da calculadora. Nao da uma pagina.
+# Miami entrou em 5/dez/2026, quando a composicao dos impostos da diaria foi
+# apurada e virou linha de taxa na ficha.
 
 # o estado do NAO_COBRAM vira a resposta curta
 CURTA = {

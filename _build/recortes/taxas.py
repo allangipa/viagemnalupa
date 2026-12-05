@@ -90,8 +90,10 @@ COBRAM = [
      "12,5% do valor do quarto, mais US$ 3 por quarto por noite.",
      ["12,5% do valor do quarto", "(US$ 3) por noite por quarto"]),
     ("Miami", "miami/quanto-custa", "Impostos sobre a diária e resort fee", "13% a 14%",
-     "A diária publicada não inclui os impostos nem a resort fee diária.",
-     ["some de 13% a 14% de impostos e a resort fee diária"]),
+     "6% de imposto estadual mais 6% de impostos do condado em Miami; Miami Beach troca parte deles por 4% de "
+     "imposto municipal. Com a sobretaxa do condado, a ficha usa 13% a 14%. A resort fee do hotel é à parte.",
+     ["some de 13% a 14% de impostos e a resort fee diária", "6% de impostos do condado",
+      "4% de imposto municipal sobre o quarto"]),
     ("Tóquio", "toquio/quanto-custa", "Taxa de hospedagem e taxa de saída do Japão", "¥ 100 ou ¥ 200 por noite",
      "Por pessoa, conforme a diária; isenta abaixo de ¥ 10.000. Vira 3% da diária em abril de 2027, segundo a "
      "proposta oficial e a imprensa. À parte, a taxa de saída do país, ¥ 3.000, vem na passagem.",

@@ -1,0 +1,31 @@
+Miami - impostos sobre a diaria. Leitura de 05/12/2026 (navegador).
+
+== OFICIAL: Miami-Dade County, Regulatory and Economic Resources, "Convention and Tourist Taxes"
+https://www.miamidade.gov/global/service.page?Mduid_service=ser1499797928395868  (secao "Tourist Tax Rates and Expenditures")
+"In addition to the 6 percent Florida sales tax, businesses must also pay the following taxes."
+"In total, a 6 percent tax is collected on the rental amount from any person who rents, leases or lets for consideration any
+living quarter accommodations in a hotel [...] rented for a period of six months or less."
+"3 percent Convention Development Tax collected throughout Miami-Dade County, with the exception of the cities of Surfside
+and Bal Harbour."
+"2 percent Tourist Development Tax collected throughout Miami-Dade County, with the exception of the cities of Surfside and
+Bal Harbour and Miami Beach."
+"1 percent Professional Sports Facilities Franchise Tax collected throughout Miami-Dade County, with the exception of the
+cities of Surfside and Bal Harbour and Miami Beach."
+"In addition to the 3 percent Convention Development Tax, facilities in Miami Beach are subject to a 4 percent tax on the
+rent of a room or rooms in any hotel, motel, rooming house or apartment house"
+"A 2 percent Food and Beverage Tax is collected on the sale of all food and beverages [...] in establishments located in the
+same location as a hotel or motel"
+
+== OFICIAL: Florida Department of Revenue, https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx
+"Florida's general state sales tax rate is 6%"
+"Many Florida counties have a discretionary sales surtax (county tax) that applies to most transactions subject to the sales
+or use tax." "In addition to state sales and use tax and discretionary sales surtax, Florida law allows counties to impose
+local option transient rental taxes [...] for a term of six months or less."
+A aliquota da sobretaxa de Miami-Dade esta no formulario DR-15DSS, que nao lemos.
+
+== NAO LIDOS: os PDFs do estado (edr.state.fl.us, 2026LOTTrates.pdf), do orcamento do condado (appendix N) e de Miami Beach
+(Resort-Tax.pdf) foram baixados, mas nao conseguimos extrair o texto. As paginas antigas do Tax Collector e a de resort tax
+de Miami Beach devolveram 404.
+
+Conta: 6% + 6% = 12% (Miami); 6% + 3% + 4% = 13% (Miami Beach). Com 1% de sobretaxa: 13% e 14%, que e a faixa que a ficha
+ja usava desde 29/09/2026.
