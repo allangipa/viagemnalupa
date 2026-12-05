@@ -1003,3 +1003,88 @@ details.fundo .conta{font-family:"IBM Plex Mono",monospace; letter-spacing:.1em;
 .relato-nota{color:var(--nevoa); font-size:.85rem; margin:0}
 .relato-form .btn{align-self:flex-start}
 .relato-ok{color:var(--gelo); border-left:3px solid var(--ciano); padding:.6rem .9rem; background:var(--noite); margin:0}
+
+/* ============================================================
+   Interface em Archivo e cabecalho novo — 5/dez/2026
+
+   Da comparacao visual com os concorrentes: botoes e rotulos em letra de
+   maquina, caixa alta espacada e 10-11 px davam ao site cara de ficha
+   tecnica antiga. A IBM Plex Mono fica so onde ha NUMERO (preco, total,
+   contagem): e ali que a largura fixa ajuda a comparar.
+
+   Este bloco vem por ultimo e so troca letra, tamanho e espacamento; as
+   regras de cima seguem donas de cor, borda e margem. Para voltar ao
+   desenho anterior, basta apagar o bloco (e tirar layout/cabecalho.py da
+   cadeia do regera_ficha.py).
+   ============================================================ */
+
+/* botoes e links de acao: frase comum, sem caixa alta */
+.chip, .pg, .foto-btn, .bv, .mapa, .btn, .cc, .calc-abas .cc,
+.idx-atalho a, .parada, .sv-carregando{
+  font-family:"Archivo",system-ui,sans-serif; font-weight:600; font-size:.86rem;
+  letter-spacing:0; text-transform:none}
+.parada{font-size:.8rem; font-weight:500}
+
+/* notas e linhas de apoio */
+.assinatura, .migalhas, .contagem, .preco-nota, .parceiro .p-nota,
+.calc-ctrl label, .relato-form label, .cc-big span, .idx-irmas a span, .calc-dur,
+details.resp-cid>summary .resp-n, .dqc span, .dqt span{
+  font-family:"Archivo",system-ui,sans-serif; font-weight:500; font-size:.8rem;
+  letter-spacing:0; text-transform:none}
+.foto-cred, .hero-capa .foto-cred, .idx-nota-afiliado{
+  font-family:"Archivo",system-ui,sans-serif; font-size:.74rem; letter-spacing:0}
+details.fundo .conta{font-family:"Archivo",system-ui,sans-serif; letter-spacing:0}
+
+/* manchete de aviso e de bloco que abre e fecha */
+.aviso .t, details.aviso>summary.t, details.fundo>summary{
+  font-family:"Archivo",system-ui,sans-serif; font-weight:700; font-size:.92rem;
+  letter-spacing:0; text-transform:none; line-height:1.4}
+
+/* rotulos curtos: seguem em caixa alta, agora em Archivo */
+.eyebrow, .dest .pais, .selo, .num-b .r, .pcel .rotp, thead th, .tag,
+.foto-lab, .rot, .idx-tit, .calc .t, .cc-rot, .leitura .r,
+.selo-apur .marca-v, .tag-pub{
+  font-family:"Archivo",system-ui,sans-serif; font-weight:700; font-size:.72rem;
+  letter-spacing:.05em}
+.flag{font-family:"Archivo",system-ui,sans-serif; font-weight:700; letter-spacing:.04em}
+
+/* ---------- cabecalho ----------
+   Sempre azul-tinta, nos dois temas, como a .faixa: e a cor da marca.
+   A marcacao sai do _build/layout/cabecalho.py. */
+.bar{background:#0B1622; border-bottom:1px solid #23405C; color:#E9EFED}
+.bar-in{flex-wrap:nowrap; padding:.6rem clamp(1rem,4vw,2.4rem); gap:1.2rem}
+.bar a:focus-visible{outline-color:#FFB703}
+.marca{gap:.7rem; min-height:44px}
+.marca img{width:40px; height:40px}
+.marca span{position:static; font-family:"Fraunces",Georgia,serif; font-weight:600;
+  font-size:1.32rem; letter-spacing:-.01em; color:#F4F7F6; white-space:nowrap}
+.menu-ck{position:absolute; opacity:0; width:1px; height:1px; pointer-events:none}
+.menu-bt{display:none}
+.bar nav{flex-wrap:nowrap; align-items:center; gap:.2rem}
+.bar nav a{font-family:"Archivo",system-ui,sans-serif; font-weight:600; font-size:.95rem;
+  letter-spacing:0; text-transform:none; color:#D5DEDC; padding:.5rem .8rem;
+  border-radius:999px; display:inline-flex; align-items:center; gap:.4rem;
+  white-space:nowrap; min-height:40px}
+.bar nav a:hover, .bar nav a[aria-current="page"]{color:#FFB703; text-decoration:none}
+.bar nav a.nav-cta{background:#FFB703; color:#0B1622; padding:.5rem 1.15rem; margin-left:.5rem}
+.bar nav a.nav-cta:hover, .bar nav a.nav-cta[aria-current="page"]{background:#FFC94A; color:#0B1622}
+
+/* celular e tela estreita: a nav vira um painel que o botao abre */
+@media (max-width:58rem){
+  .bar-in{padding:.45rem clamp(1rem,4vw,2.4rem)}
+  .marca img{width:34px; height:34px}
+  .marca span{font-size:1.14rem}
+  .menu-bt{display:inline-flex; width:44px; height:44px; align-items:center;
+    justify-content:center; cursor:pointer; border-radius:10px; margin-right:-.6rem}
+  .menu-bt span{display:block; width:22px; height:2px; border-radius:2px; background:#E9EFED;
+    box-shadow:0 7px 0 #E9EFED, 0 -7px 0 #E9EFED}
+  .menu-ck:checked+.menu-bt span{background:#FFB703; box-shadow:0 7px 0 #FFB703, 0 -7px 0 #FFB703}
+  .menu-ck:focus-visible+.menu-bt{outline:2px solid #FFB703; outline-offset:-4px}
+  .bar nav{display:none; position:absolute; left:0; right:0; top:100%; background:#0B1622;
+    border-bottom:1px solid #23405C; flex-direction:column; align-items:stretch; gap:0;
+    padding:.2rem clamp(1rem,4vw,2.4rem) 1.1rem; box-shadow:0 18px 30px -18px rgba(0,0,0,.7)}
+  .menu-ck:checked~nav{display:flex}
+  .bar nav a{font-size:1.05rem; padding:.9rem .2rem; border-radius:0; min-height:48px;
+    border-bottom:1px solid #1B3148}
+  .bar nav a.nav-cta{margin:.9rem 0 0; justify-content:center; border-radius:999px; border-bottom:0}
+}

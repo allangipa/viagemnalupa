@@ -578,3 +578,15 @@ foto e cada campo — mais a tabela dos outros pontos da cidade. Não tem texto 
   o h1 e a pergunta são escritos lá (e cada número é conferido contra a origem), porque o preço de capa
   do ponto nem sempre é a tarifa do metrô. A origem pode ser o ponto do guia (`guia=`) ou linhas da
   ficha de custos (`ficha=[rótulos]`), quando o guia não tem ponto de transporte.
+
+## Cabeçalho e letra de interface (5/dez/2026)
+
+- **`layout/cabecalho.py`** escreve a barra do topo em todas as páginas: marca de 40 px com o nome,
+  Destinos · Ingressos e taxas · Sobre · Buscar e o botão Calculadora. No celular a navegação vira
+  um painel aberto por uma caixa de marcar (`.menu-ck`), sem JavaScript. Está na cadeia do
+  `regera_ficha.py`, porque os geradores ainda escrevem o cabeçalho antigo e este passo repõe.
+  Para mudar um item do menu, mude `ITENS` nele, não os geradores.
+- **`layout/data_capa.py`** mantém a "Última apuração" da capa: é a data mais recente no nome dos
+  arquivos das pastas `fontes/`. Sem arquivo de fonte novo, a data não anda.
+- **Letra.** O último bloco do `site.css` ("Interface em Archivo") tira a IBM Plex Mono de botões,
+  rótulos e notas; ela fica só nos números. Apagar o bloco devolve o desenho anterior.
