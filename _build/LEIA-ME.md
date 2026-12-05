@@ -527,3 +527,18 @@ o guia ou a página de pergunta só do destino já publica, e leva a ela.
 - **Não escreva "N destinos"** para o subconjunto: a página diz "lugares"
   (Jericoacoara e Maragogi nem são destinos próprios do site).
 - O link na home sai do `cluster/home.py`, no grupo "Todos os destinos".
+
+## Relato de leitor: `relato/instala.py`
+
+Desde 05/12/2026 cada guia de destino termina com o bloco "Você já foi? Conte como foi",
+posto por `relato/instala.py` (está na cadeia do `regera_ficha.py`, antes do cachebust).
+
+- **Nada é publicado sozinho.** O formulário faz POST para o FormSubmit, que repassa ao e-mail
+  de contato (lido de `/contato/`). O relato aprovado entra na página a mão, marcado como relato
+  de leitor.
+- **Dois consentimentos separados:** `publicar` (obrigatório) e `novidades` (opcional, desmarcado).
+  Só quem marcou `novidades` entra na lista de aviso de destino novo.
+- **`assets/js/relato.js`** só evita a ida e volta ao FormSubmit; sem JS o formulário funciona.
+- **Está declarado em `/privacidade/#formulario` e em `/contato/`.** Trocar de serviço de envio
+  ou pedir campo novo exige mudar esses dois textos no mesmo commit.
+- Para tirar: `python _build/relato/instala.py --remove --aplica`.

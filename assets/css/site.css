@@ -954,3 +954,25 @@ details.fundo .conta{font-family:"IBM Plex Mono",monospace; letter-spacing:.1em;
   color:var(--nevoa); margin:.3rem 0 0}
 .idx-nota-afiliado a{color:var(--nevoa); text-decoration:underline}
 .idx-nota-afiliado a:hover{color:var(--ambar)}
+
+/* Relato de leitor (05/12/2026): o formulário no fim de cada guia.
+   Mesmos campos da calculadora, para não nascer um segundo estilo de input. */
+.relato-form{display:flex; flex-direction:column; gap:1rem; max-width:46rem}
+.relato-linha{display:grid; grid-template-columns:repeat(auto-fit,minmax(13rem,1fr)); gap:1rem}
+.relato-form label{display:flex; flex-direction:column; gap:.3rem;
+  font-family:"IBM Plex Mono",monospace; font-size:.75rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--nevoa)}
+.relato-form input[type=text],.relato-form input[type=email],.relato-form textarea{
+  font-family:"Archivo","Helvetica Neue",Arial,sans-serif; font-size:.95rem;
+  letter-spacing:0; text-transform:none; color:var(--gelo);
+  background:var(--tinta); border:1px solid var(--rule); border-radius:0;
+  padding:.5rem .6rem; width:100%; min-height:2.6rem}
+.relato-form textarea{resize:vertical; line-height:1.5}
+.relato-form input:hover,.relato-form textarea:hover{border-color:var(--ambar)}
+.relato-form label.relato-cx{flex-direction:row; align-items:flex-start; gap:.6rem;
+  font-family:"Archivo","Helvetica Neue",Arial,sans-serif; font-size:.92rem;
+  letter-spacing:0; text-transform:none}
+.relato-cx input{margin-top:.2rem; width:1.05rem; height:1.05rem; accent-color:var(--ambar); flex:none}
+.relato-nota{color:var(--nevoa); font-size:.85rem; margin:0}
+.relato-form .btn{align-self:flex-start}
+.relato-ok{color:var(--gelo); border-left:3px solid var(--ciano); padding:.6rem .9rem; background:var(--noite); margin:0}
