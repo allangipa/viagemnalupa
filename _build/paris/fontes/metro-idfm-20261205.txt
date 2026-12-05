@@ -1,0 +1,19 @@
+Paris - metro. Leitura de 05/12/2026 (navegador), Ile-de-France Mobilites.
+
+https://www.iledefrance-mobilites.fr/titres-et-tarifs/detail/ticket-metro-train-rer
+"Ticket Metro-Train-RER / Voyagez en metro, train ou RER dans toute l'Ile-de-France, hors aeroports / 2,55 EUR a l'unite"
+"Ticket Metro-Train-RER  Plein tarif 2,55 EUR  Tarif reduit 1,30 EUR"
+"Tarifs valables dans toute l'Ile-de-France, hors gares aeroportuaires."
+"Avec Navigo Liberte +, le trajet coute 2,04 EUR au lieu de 2,55 EUR."
+"Non favorable: Votre trajet comprend un bus ou un tramway. Alternatives: Ticket Bus-Tram"
+
+https://www.iledefrance-mobilites.fr/titres-et-tarifs/detail/ticket-paris-region-aeroports
+"Ticket Paris Region <> Aeroports / 14 EUR par trajet" "Plein tarif 14 EUR  Tarif reduit 7 EUR" "Tarifs applicables au 1er janvier 2026."
+"Aeroport d'Orly via le metro 14 ou Orlyval / Aeroport Charles de Gaulle via le RER B"
+
+https://www.iledefrance-mobilites.fr/titres-et-tarifs/detail/forfait-navigo-jour
+"Forfait Navigo Jour / 12,30 EUR par jour / toutes zones (hors aeroports)" "Toutes zones 1 a 5: 12,30 EUR"
+"Tarif unique : aucun tarif reduit ne s'applique a ce forfait."
+
+Conta nossa: 12,30 / 2,55 = 4,8 -> o Navigo Jour compensa a partir da quinta viagem do dia.
+NAO ABRIU: ratp.fr (verificacao anti-robo da Cloudflare). Nao contornamos.

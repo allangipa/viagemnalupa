@@ -1,0 +1,15 @@
+Madri - metro. Leitura de 05/12/2026 (navegador), Metro de Madrid.
+https://www.metromadrid.es/es/viaja-en-metro/titulos-y-tarifas/tarifas
+
+"El Consejo de Administracion del Consorcio Regional de Transportes de Madrid, en su reunion del 29 de diciembre de 2025, ha
+acordado mantener la subvencion tarifaria [...] desde el 1 de enero y hasta el 31 de diciembre de 2026, se continuara aplicando
+una reduccion del 40% en los billetes de 10 viajes [...] Se excluyen de esta medida los billetes sencillos y billetes Turisticos."
+SENCILLOS Y 10 VIAJES (EUR): Sencillo Metro Zona A (incluido ML1): 1,50 - 2,00 (*). 10 Viajes METROBUS (Metro zona A y EMT): 7,30.
+Combinado Sencillo: 3,00. Combinado 10 viajes: 10,90.
+AEROPUERTO: Sencillo Metro Zona A + Suplemento AEROPUERTO: 4,50 - 5,00 (**). Suplemento AEROPUERTO (estaciones Aeropuerto
+T1-T2-T3 y Aeropuerto T4): 3,00.
+"(*) Precio minimo de 1,50 EUR hasta 5 estaciones; 0,10 EUR por cada estacion adicional, hasta un maximo de 2,00 EUR para
+recorridos superiores a 9 estaciones." "LOS NINOS MENORES DE 4 ANOS NO PRECISAN TITULO DE TRANSPORTES."
+"se pueden realizar tantas validaciones consecutivas como viajeros utilicen el servicio con la misma tarjeta, con la sola
+condicion de que los viajeros inicien y finalicen el viaje juntos."
+"Para viajar en Metro de Madrid es necesario disponer de una de las Tarjetas de Transporte Publico". Preco do cartao: nao lido.

@@ -178,16 +178,30 @@ FICHAS = {
              "<b>Setembro de 2026 é o mês mais caro (€ %s) e agosto o mais barato "
              "(€ %s)</b>: em Madri a diária cai no verão, como em Granada." % tuple(("%.2f" % v).replace(".", ",") for v in
                                                 (MEDIA, ADR["set/2026"], ADR["ago/2026"]))),
+            # Apurado em 5/dez/2026 (antes: "Nao apurado"). Segue fora do total, com
+            # valor 0: a ficha nao supoe quantas viagens o leitor faz.
             ("ingresso", 0, "Transporte urbano",
-             "<span class=\"flag\">Não apurado</span>",
-             "Não apuramos tarifa de metrô, de ônibus nem do trem ao aeroporto. "
-             "<b>Registre o que a geografia obriga:</b> o Paseo del Arte, o palácio e as "
-             "praças se fazem a pé, um do outro — <b>mas o Bernabéu não</b>, e Debod "
-             "também fica fora desse eixo."),
+             "€ 1,50 a € 2,00 a viagem",
+             "Fonte: página de tarifas do Metro de Madrid (metromadrid.es), consultada em "
+             "5/dez/2026.<br>"
+             "<b>Bilhete simples na zona A: de € 1,50 a € 2,00</b> — € 1,50 até 5 estações, "
+             "mais € 0,10 por estação, até o máximo de € 2,00 acima de 9 estações.<br>"
+             "<b>10 viagens (Metrobús): € 7,30</b>, com o desconto de 40% mantido de 1º de "
+             "janeiro a 31 de dezembro de 2026. Vale no metrô da zona A e nos ônibus da EMT, "
+             "e várias pessoas podem usar o mesmo cartão se viajarem juntas.<br>"
+             "<b>Aeroporto: suplemento de € 3,00</b> para entrar ou sair nas estações "
+             "Aeropuerto T1-T2-T3 e T4; o bilhete simples com o suplemento sai de € 4,50 a "
+             "€ 5,00.<br>"
+             "Menor de 4 anos não precisa de bilhete. Os bilhetes são carregados num cartão "
+             "de transporte; <b>não apuramos o preço do cartão</b>.<br>"
+             "<b>O que a geografia obriga:</b> o Paseo del Arte, o palácio e as praças se "
+             "fazem a pé, um do outro — <b>mas o Bernabéu não</b>, e Debod também fica fora "
+             "desse eixo.<br>"
+             "<span class=\"flag\">Fora do total</span> esta ficha não supõe quantas viagens você faz."),
         ],
         "rodape_tabela": ("Valores em euro, por pessoa, apurados em 29 de setembro de 2026. "
-                          "<b>Uma linha está fora do total</b>, o transporte, por falta de "
-                          "fonte oficial. <b>E os ingressos, € 101, caem para € 42</b> "
+                          "<b>Uma linha está fora do total</b>, o transporte, porque a ficha "
+                          "não supõe quantas viagens você faz. <b>E os ingressos, € 101, caem para € 42</b> "
                           "para quem encaixa as quatro janelas gratuitas — o "
                           "roteiro mostra como três delas encadeiam numa segunda-feira."),
         "parceiros": [

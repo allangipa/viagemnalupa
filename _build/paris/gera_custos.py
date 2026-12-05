@@ -220,11 +220,24 @@ FICHAS = {
              "<span class=\"flag\">O que não se sabe</span> se o valor é de Paris "
              "intramuros, se inclui imposto, e como varia por mês ou categoria. "
              "<b>A taxe de séjour, acima, incide sobre a diária e é cobrada à parte.</b>"),
+            # Apurado em 5/dez/2026 (antes: "Nao apurado"). Segue fora do total, com
+            # valor 0: a ficha nao supoe quantas viagens o leitor faz.
             ("ingresso", 0, "Transporte urbano",
-             "Não apurado",
-             "<b>Não apuramos tarifa de metrô nem de RER para esta ficha.</b> "
-             "<b>Versalhes fica fora de Paris</b> e exige deslocamento que não está "
-             "nesta conta."),
+             "€ 2,55 a viagem",
+             "Fonte: Île-de-France Mobilités, a autoridade de transporte da região "
+             "(iledefrance-mobilites.fr), consultada em 5/dez/2026.<br>"
+             "<b>Ticket Métro-Train-RER: € 2,55 a viagem</b>, em toda a Île-de-France, "
+             "<b>menos os aeroportos</b>; tarifa reduzida, € 1,30. Ônibus e bonde têm "
+             "bilhete próprio.<br>"
+             "<b>Aeroportos de Orly e Charles de Gaulle: € 14 por trajeto</b>, no Ticket "
+             "Paris Région ⇄ Aéroports, tarifa de 1º de janeiro de 2026; reduzida, € 7.<br>"
+             "<b>Navigo Jour: € 12,30 por dia</b>, viagens ilimitadas nas zonas 1 a 5, sem "
+             "os aeroportos. Pela nossa conta, compensa a partir da quinta viagem do "
+             "dia.<br>"
+             "<b>Versalhes fica fora de Paris</b>, mas dentro da Île-de-France: o bilhete de "
+             "€ 2,55 vale em toda a região.<br>"
+             "<span class=\"flag\">Fora do total</span> esta ficha não supõe quantas viagens você faz. O site da RATP respondeu com verificação anti-robô; não "
+             "contornamos."),
         ],
         "rodape_tabela": ("Valores em euro, por pessoa, apurados em 30 de setembro de "
                           "2026. <b>Três linhas estão fora do total</b>: o Orsay, que "

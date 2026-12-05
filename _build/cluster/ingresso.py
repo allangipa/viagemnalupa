@@ -57,8 +57,7 @@ PAGINAS = [
 #     todo numero deles e conferido contra a pagina de origem;
 #   - a origem pode ser a FICHA de custos (linhas da tabela, pelo rotulo),
 #     quando o guia nao tem um ponto de transporte: Barcelona e Lisboa.
-# So entram cidades com tarifa apurada. Paris, Madri, Roma e Nova York tem
-# "Nao apurado" na ficha; Santiago e Rio tem uma frase so.
+# So entram cidades com tarifa apurada. Santiago e Rio tem uma frase so na ficha.
 METRO = [
     dict(slug="londres", pasta="metro", guia="metro-e-aeroporto", curto="Metrô", cidade="Londres",
          onde="em Londres", de="de Londres", sobre="o metrô de Londres",
@@ -88,6 +87,33 @@ METRO = [
          titulo="Metrô de Lisboa em 2026: € 1,72 a viagem no zapping",
          h1="Metrô de Lisboa: quanto custa em 2026",
          pergunta="Quanto custa o metrô de Lisboa em 2026?"),
+    # Apurados em 5/dez/2026 e postos na linha "Transporte urbano" da ficha (fora do total).
+    dict(slug="paris", pasta="metro", ficha=[r"Transporte urbano"], curto="Metrô",
+         cidade="Paris", onde="em Paris", de="de Paris", sobre="o metrô de Paris",
+         nome="Metrô de Paris", tag="Transporte", preco="€ 2,55", nota="a viagem; aeroporto, € 14",
+         titulo="Metrô de Paris em 2026: € 2,55 a viagem, aeroporto € 14",
+         h1="Metrô de Paris: quanto custa em 2026",
+         pergunta="Quanto custa o metrô de Paris em 2026?"),
+    dict(slug="madri", pasta="metro", ficha=[r"Transporte urbano"], curto="Metrô",
+         cidade="Madri", onde="em Madri", de="de Madri", sobre="o metrô de Madri",
+         nome="Metrô de Madri", tag="Transporte", preco="€ 1,50 a € 2,00", nota="a viagem; 10 viagens, € 7,30",
+         titulo="Metrô de Madri em 2026: € 1,50 a € 2,00; 10 viagens, € 7,30",
+         h1="Metrô de Madri: quanto custa em 2026",
+         pergunta="Quanto custa o metrô de Madri em 2026?"),
+    dict(slug="roma", pasta="metro", ficha=[r"Transporte urbano"], curto="Metrô",
+         cidade="Roma", onde="em Roma", de="de Roma", sobre="o metrô de Roma",
+         nome="Metrô de Roma", tag="Transporte", preco="€ 1,50", nota="o bilhete de 100 minutos; 24 horas, € 8,50",
+         titulo="Metrô de Roma em 2026: € 1,50 o bilhete, € 8,50 por 24 horas",
+         h1="Metrô de Roma: quanto custa em 2026",
+         pergunta="Quanto custa o metrô de Roma em 2026?"),
+    # Nova York: a ficha e feita a mao; a linha do metro foi atualizada em 5/dez/2026
+    # (US$ 3 desde 4/jan/2026, pela imprensa: os sites da MTA recusaram o acesso).
+    dict(slug="nova-york", pasta="metro", ficha=[r"Metrô, semana inteira"], curto="Metrô",
+         cidade="Nova York", onde="em Nova York", de="de Nova York", sobre="o metrô de Nova York",
+         nome="Metrô de Nova York", tag="Transporte", preco="US$ 3", nota="a viagem; teto de US$ 35 em sete dias",
+         titulo="Metrô de Nova York em 2026: US$ 3 a viagem, teto de US$ 35",
+         h1="Metrô de Nova York: quanto custa em 2026",
+         pergunta="Quanto custa o metrô de Nova York em 2026?"),
 ]
 
 ARTIGO = re.compile(r'<article class="ponto" id="([^"]+)">(.*?)</article>', re.S)

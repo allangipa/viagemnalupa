@@ -159,12 +159,23 @@ FICHAS = {
              "rodada. Usar média de agregador seria furar a regra da casa na linha mais "
              "cara da viagem — e aqui seria pior, porque a diária anunciada ainda não "
              "inclui o contributo da linha acima."),
+            # Apurado em 5/dez/2026 (antes: "Nao apurado"). Segue fora do total, com
+            # valor 0: a ficha nao supoe quantas viagens o leitor faz.
             ("ingresso", 0, "Transporte urbano",
-             "<span class=\"flag\">Não apurado</span>",
-             "Não apuramos tarifa de metrô, ônibus nem do trem ao aeroporto. <b>Registre o "
-             "que a geografia dá de presente:</b> Panteão, Trevi, Navona e Piazza di "
+             "€ 1,50 por 100 minutos",
+             "Fonte: página de bilhetes da ATAC, a empresa de transporte de Roma "
+             "(atac.roma.it), consultada em 5/dez/2026.<br>"
+             "<b>BIT, o bilhete integrado: € 1,50</b>, válido por 100 minutos em ônibus e "
+             "bonde. <b>No metrô, vale uma única viagem</b>, mesmo trocando de linha, desde "
+             "que sem sair pelas catracas.<br>"
+             "<b>Roma 24H: € 8,50. 48H: € 15,00. 72H: € 22,00.</b> Viagens ilimitadas dentro "
+             "de Roma, a contar da primeira validação. A carta de sete dias (CIS) custa "
+             "€ 29,00.<br>"
+             "<b>Criança até 10 anos não paga.</b><br>"
+             "<b>O que a geografia dá de presente:</b> Panteão, Trevi, Navona e Piazza di "
              "Spagna formam um circuito a pé no centro, e só o Panteão cobra. O Vaticano e "
-             "o Coliseu ficam em pontas opostas desse circuito."),
+             "o Coliseu ficam em pontas opostas desse circuito.<br>"
+             "<span class=\"flag\">Fora do total</span> esta ficha não supõe quantas viagens você faz. <b>Não apuramos o trem do aeroporto.</b>"),
         ],
         "rodape_tabela": ("Valores em euro, por pessoa, apurados em 29 de setembro de 2026. "
                           "<b>Três linhas estão fora do total</b>: o contributo di "

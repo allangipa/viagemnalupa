@@ -1,0 +1,14 @@
+Nova York - metro. Leitura de 05/12/2026.
+
+NAO ABRIRAM: mta.info ("Access Denied", inclusive o comunicado "MTA Board Adopts Fare and Toll Increases to Take Effect
+January 2026") e omny.info (403). Nao contornamos.
+
+IMPRENSA: ABC7 New York (WABC), 04/01/2026,
+https://abc7ny.com/post/mta-fare-increases-3-commuters-buses-subway-trains-nyc/18350815/
+"The base cost to ride the subway or bus went up 10 cents to $3 on Sunday morning"
+"a $35 unlimited seven-day pass, an increase from the current $34. After riders pay for 12 trips in a seven-day period, all
+subsequent trips are free, meaning no rider will pay more than $35 in a week."
+"Subway and bus fares last went up in 2023, when it rose from $2.75 to $2.90."
+"The hike completes the MTA's transition from MetroCard swipes to OMNY tap and ride."
+
+Na ficha: data-dia passou de 5.80 (2 x US$ 2,90) para 6.00 (2 x US$ 3); o teto de US$ 35 ja estava certo.
