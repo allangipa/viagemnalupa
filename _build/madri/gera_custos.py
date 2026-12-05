@@ -198,10 +198,17 @@ FICHAS = {
              "fazem a pé, um do outro — <b>mas o Bernabéu não</b>, e Debod também fica fora "
              "desse eixo.<br>"
              "<span class=\"flag\">Fora do total</span> esta ficha não supõe quantas viagens você faz."),
+            # Apurado em 5/dez/2026, para a serie "X tem taxa de turismo?".
+            ("taxa", None, "Taxa turística", "não existe",
+             "<span class=\"flag\">Só em fonte secundária</span> <b>Madri não cobra taxa turística.</b> A prefeitura e o governo "
+             "regional descartaram o tributo: a posição da prefeitura foi firmada no plenário "
+             "de 25 de junho de 2024, e a criação dependeria de norma regional (Madridinforma, "
+             "24/jul/2026). Não achamos documento oficial de 2026 sobre o tema. Se o hotel "
+             "cobrar algo com esse nome, pergunte o que é. <b>Fora do total.</b>"),
         ],
         "rodape_tabela": ("Valores em euro, por pessoa, apurados em 29 de setembro de 2026. "
-                          "<b>Uma linha está fora do total</b>, o transporte, porque a ficha "
-                          "não supõe quantas viagens você faz. <b>E os ingressos, € 101, caem para € 42</b> "
+                          "<b>O transporte está fora do total</b>, porque a ficha não supõe "
+                          "quantas viagens você faz. <b>E os ingressos, € 101, caem para € 42</b> "
                           "para quem encaixa as quatro janelas gratuitas — o "
                           "roteiro mostra como três delas encadeiam numa segunda-feira."),
         "parceiros": [

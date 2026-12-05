@@ -108,6 +108,17 @@ FICHAS = {
              "<span class=\"flag\">Sem valor fixo</span> o museu pede contribuição "
              "voluntária, sem tabela publicada. Fica fora do total porque não há número a "
              "somar."),
+            # Apurado em 5/dez/2026, para a serie "X tem taxa de turismo?".
+            ("taxa", None, "Ecotasa (taxa de turismo)", "extinta",
+             "<span class=\"flag\">Só em fonte secundária</span> <b>a Ecotasa de Bariloche deixou de ser cobrada.</b> O Superior "
+             "Tribunal de Justiça de Río Negro a declarou inconstitucional em fevereiro de "
+             "2025, seguindo a Corte Suprema, e mandou o município parar de cobrar (Infobae, "
+             "26/fev/2025). Era paga junto com a hospedagem e chegava a 11.000 pesos por "
+             "pessoa.<br>"
+             "<b>Pode voltar:</b> em outubro de 2026 o prefeito defendeu recriar a taxa, com "
+             "cobrança pelo próprio município; os hoteleiros são contra, e não há valor nem "
+             "data (Ladevi, 11/out/2026). Se aparecer na conta do hotel, pergunte com base "
+             "em qual norma. <b>Fora do total.</b>"),
         ],
         "rodape_tabela": ("Valores em peso argentino, por pessoa, apurados em 17 de setembro "
                           "de 2026. <b>A entrada do Parque Nacional é por dia</b> e aparece "
@@ -176,10 +187,20 @@ FICHAS = {
              "de uso público, inclusive as que ficam em frente a resorts."),
             ("ingresso", 0, "Playa Macao", "Grátis",
              "A praia pública mais aberta da região. Não há bilheteria."),
+            # Apurado em 5/dez/2026, para a serie "X tem taxa de turismo?".
+            ("taxa", None, "Tarjeta de Turista", "US$ 10, na passagem",
+             "Fonte: Dirección General de Impuestos Internos, o fisco dominicano "
+             "(dgii.gov.do), consultada em 5/dez/2026.<br>"
+             "<b>US$ 10,00 por entrada no país</b>, válida para até 30 dias. <b>Desde 25 de "
+             "abril de 2018 ela já vem incluída em toda passagem aérea emitida fora da "
+             "República Dominicana</b>: quem chega de avião não paga nada no aeroporto.<br>"
+             "<b>Não apuramos os impostos e a taxa de serviço</b> que os hotéis somam à "
+             "diária. <b>Fora do total</b>, porque vem na passagem."),
         ],
         "rodape_tabela": ("Valores em dólar, por pessoa, apurados em 17 de setembro de 2026. "
-                          "<b>Três linhas estão fora do total</b> por falta de tarifa única "
-                          "publicada, e estão marcadas na tabela. O total é o que dá para "
+                          "<b>Quatro linhas estão fora do total</b>: três por falta de tarifa "
+                          "única publicada, marcadas na tabela, e a Tarjeta de Turista, que "
+                          "já vem na passagem. O total é o que dá para "
                           "somar com fonte, não o que a viagem custa."),
         "parceiros": [
             ("https://www.booking.com/", "Booking.com", "resorts e hotéis"),

@@ -67,6 +67,13 @@ CIDADES = {
     # fora da soma. O quarto item e o rotulo da linha, para acha-la.
     "roma":          ("Roma", "em Roma", "de Roma", "Contributo di soggiorno"),
     "paris":         ("Paris", "em Paris", "de Paris", "Taxe de séjour"),
+    # Apurados em 5/dez/2026 e postos na ficha de cada um como linha de taxa.
+    "cancun":        ("Cancún", "em Cancún", "de Cancún"),
+    "punta-cana":    ("Punta Cana", "em Punta Cana", "de Punta Cana"),
+    "nova-york":     ("Nova York", "em Nova York", "de Nova York"),
+    "bariloche":     ("Bariloche", "em Bariloche", "de Bariloche"),
+    "madri":         ("Madri", "em Madri", "de Madri"),
+    "santiago":      ("Santiago", "em Santiago", "de Santiago"),
 }
 # Miami fica de fora: a ficha so tem uma frase sobre os impostos da diaria
 # (13% a 14% e resort fee), dentro da nota da calculadora. Nao da uma pagina.
@@ -74,6 +81,8 @@ CIDADES = {
 # o estado do NAO_COBRAM vira a resposta curta
 CURTA = {
     "revogada": "Não mais",
+    "extinta": "Não mais",
+    "não achada": "Não achamos nenhuma",
     "não existe": "Não",
     "ainda não existe": "Ainda não",
     "não existe para hóspede": "Não",

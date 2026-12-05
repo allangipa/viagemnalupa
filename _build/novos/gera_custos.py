@@ -98,6 +98,20 @@ FICHAS = {
              "<span class=\"flag\">Não apurado</span>",
              "Não levantamos tarifa de ônibus da Zona Hoteleira nem de táxi, e não vamos "
              "publicar número que não conferimos. <b>Fora do total.</b>"),
+            # Apurado em 5/dez/2026, para a serie "X tem taxa de turismo?".
+            ("taxa", None, "Visitax, a taxa do turista estrangeiro", "MX$ 285 por pessoa",
+             "Fonte: portal oficial do Visitax, do governo de Quintana Roo "
+             "(visitax.gob.mx), consultado em 5/dez/2026: <b>o pagamento é obrigatório para "
+             "todo turista estrangeiro</b>, sem tarifa diferente para criança, e se faz no "
+             "portal oficial ou em empresas autorizadas pelo fisco do estado.<br>"
+             "<span class=\"flag\">Tarifa oficial noticiada pela imprensa</span> "
+             "<b>285 pesos por pessoa</b>: o governo do estado informou, em dezembro de "
+             "2025, que o valor não subiria em 2026 (Por Esto!, 5/out/2026). O portal "
+             "oficial não mostra o valor antes do cadastro.<br>"
+             "<b>Cuidado no aeroporto:</b> o mesmo jornal relata módulos na Terminal 2 "
+             "cobrando até 550 pesos por pessoa. Pague pelo portal oficial.<br>"
+             "<b>Não apuramos</b> se os hotéis de Cancún cobram taxa por noite. <b>Fora do "
+             "total.</b>"),
         ],
         "rodape_tabela": (
             "<b>Um ponto do guia não cobra nada:</b> a Playa Delfines. "

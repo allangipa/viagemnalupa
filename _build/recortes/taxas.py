@@ -97,6 +97,22 @@ COBRAM = [
      "proposta oficial e a imprensa. À parte, a taxa de saída do país, ¥ 3.000, vem na passagem.",
      ["Isenta abaixo de ¥ 10.000 de diária por pessoa; ¥ 100 até ¥ 15.000; ¥ 200 acima",
       "Vira 3% da diária em abril de 2027", "de ¥ 1.000 para ¥ 3.000 em 1º/7/2026"]),
+    # Apurados em 5/dez/2026 (as tres abaixo e Bariloche, Madri e Santiago no NAO_COBRAM).
+    ("Cancún", "cancun/quanto-custa", "Visitax", "MX$ 285 por pessoa",
+     "Para todo turista estrangeiro, sem tarifa diferente para criança; paga-se no portal oficial. Há relato de "
+     "cobrança de até 550 pesos no aeroporto.",
+     ["o pagamento é obrigatório para todo turista estrangeiro", "285 pesos por pessoa",
+      "até 550 pesos por pessoa"]),
+    ("Punta Cana", "punta-cana/quanto-custa", "Tarjeta de Turista", "US$ 10, na passagem",
+     "Por entrada no país, válida para até 30 dias. Desde 2018 já vem incluída na passagem aérea emitida fora da "
+     "República Dominicana.",
+     ["US$ 10,00 por entrada no país", "válida para até 30 dias",
+      "já vem incluída em toda passagem aérea emitida fora da República Dominicana"]),
+    ("Nova York", "nova-york/quanto-custa", "Impostos e taxas do hotel", "5,875% + US$ 3,50 por noite",
+     "Imposto municipal de 5,875% da diária e US$ 2,00 por quarto por dia, mais US$ 1,50 de taxa estadual. Os "
+     "impostos sobre vendas incidem por cima.",
+     ["Imposto municipal de hotel: 5,875%", "mais US$ 2,00 por quarto por dia",
+      "Taxa estadual por unidade: US$ 1,50 por dia"]),
 ]
 
 NAO_COBRAM = [
@@ -126,6 +142,18 @@ NAO_COBRAM = [
      "Hotéis associados ao Visit Iguassu cobram uma taxa na recepção, mas não achamos lei municipal nem valor "
      "publicado. Pergunte se é obrigatória.",
      ["não achamos lei municipal que a crie nem o valor publicado"]),
+    ("Bariloche", "bariloche/quanto-custa", "extinta",
+     "A Ecotasa foi declarada inconstitucional em fevereiro de 2025 e deixou de ser cobrada. Em outubro de 2026 o "
+     "prefeito defendeu recriá-la; não há valor nem data. Só em fonte secundária.",
+     ["a Ecotasa de Bariloche deixou de ser cobrada", "o prefeito defendeu recriar a taxa"]),
+    ("Madri", "madri/quanto-custa", "não existe",
+     "A prefeitura e o governo regional descartaram o tributo; a posição da prefeitura é de junho de 2024. Só em "
+     "fonte secundária.",
+     ["Madri não cobra taxa turística", "25 de junho de 2024"]),
+    ("Santiago", "santiago/quanto-custa", "não achada",
+     "Um projeto de lei no Congresso chileno, segundo a imprensa, cria uma taxa de 1,25% sobre a diária do turista "
+     "estrangeiro; não confirmamos se foi aprovado. Hoje vale o contrário: a isenção de 19% de IVA na hospedagem.",
+     ["não achamos taxa de turismo em vigor em Santiago", "Boletín 16.817-05"]),
 ]
 
 VOLTA = [
@@ -187,7 +215,7 @@ def main(aplica):
     perguntas = [
         ("Quais destinos cobram taxa de turista?",
          "Entre os destinos deste site: Fernando de Noronha, Bonito, Jericoacoara e Maragogi no Brasil; Machu "
-         "Picchu, Lisboa, Porto, Barcelona, Paris, Roma, Aruba, Miami e Tóquio no exterior. O valor e a regra de cada um "
+         "Picchu, Lisboa, Porto, Barcelona, Paris, Roma, Aruba, Miami, Nova York, Cancún, Punta Cana e Tóquio no exterior. O valor e a regra de cada um "
          "estão na tabela desta página."),
         ("A taxa turística vem no preço da reserva do hotel?",
          "Em geral, não. Em Lisboa, no Porto e em Paris ela é paga no alojamento, na chegada ou na saída, por "
