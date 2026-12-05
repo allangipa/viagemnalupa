@@ -566,6 +566,7 @@ foto e cada campo — mais a tabela dos outros pontos da cidade. Não tem texto 
 - Para acrescentar uma atração: uma linha em `PAGINAS` (slug, id do ponto no guia, pasta, nome e
   preposições). Rode `--aplica` e depois a cadeia.
 - A resposta curta e a descrição pulam a frase "Fonte: …" que abre os campos; no campo ela fica.
+  A ressalva "Fonte não oficial" não é pulada: entra na resposta curta, com dois-pontos (Cerro Campanario).
 - **Regerar um guia apaga a ligação** "Página completa do ingresso…" que este script põe no ponto.
   Rode-o de novo depois de regerar um guia que esteja em `PAGINAS`.
 - **Metrô e transporte** (`/destinos/<slug>/metro/`) saem do mesmo script, pela lista `METRO`. O título,

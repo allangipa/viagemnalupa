@@ -49,6 +49,26 @@ PAGINAS = [
      "Londres", "em Londres", "de Londres"),
     ("sevilha", "real-alcazar", "real-alcazar", "Real Alcázar", "do Real Alcázar",
      "Sevilha", "em Sevilha", "de Sevilha"),
+    # Segunda leva (05/12/2026), pelas atracoes que o autocompletar sugere.
+    ("barcelona", "park-guell", "park-guell", "Park Güell", "do Park Güell", "Barcelona", "em Barcelona", "de Barcelona"),
+    ("roma", "panteao", "panteao", "Panteão", "do Panteão", "Roma", "em Roma", "de Roma"),
+    ("roma", "museus-vaticanos", "museus-vaticanos", "Museus Vaticanos", "dos Museus Vaticanos",
+     "Roma", "em Roma", "de Roma"),
+    ("sevilha", "catedral-giralda", "catedral-e-giralda", "Catedral e Giralda", "da Catedral de Sevilha e da Giralda",
+     "Sevilha", "em Sevilha", "de Sevilha"),
+    ("sevilha", "setas-de-sevilla", "setas-de-sevilla", "Setas de Sevilla", "das Setas de Sevilla",
+     "Sevilha", "em Sevilha", "de Sevilha"),
+    ("foz-do-iguacu", "parque-nacional-do-iguacu", "cataratas", "Cataratas", "das Cataratas do Iguaçu",
+     "Foz do Iguaçu", "em Foz do Iguaçu", "de Foz do Iguaçu"),
+    ("foz-do-iguacu", "itaipu", "itaipu", "Itaipu", "de Itaipu", "Foz do Iguaçu", "em Foz do Iguaçu", "de Foz do Iguaçu"),
+    ("nova-york", "summit", "summit", "SUMMIT", "do SUMMIT One Vanderbilt", "Nova York", "em Nova York", "de Nova York"),
+    ("lisboa", "oceanario", "oceanario", "Oceanário", "do Oceanário de Lisboa", "Lisboa", "em Lisboa", "de Lisboa"),
+    ("bariloche", "cerro-catedral", "cerro-catedral", "Cerro Catedral", "do Cerro Catedral",
+     "Bariloche", "em Bariloche", "de Bariloche"),
+    ("bariloche", "cerro-campanario", "cerro-campanario", "Cerro Campanario", "do Cerro Campanario",
+     "Bariloche", "em Bariloche", "de Bariloche"),
+    ("gramado", "snowland", "snowland", "Snowland", "do Snowland", "Gramado", "em Gramado", "de Gramado"),
+    ("paris", "torre-eiffel", "torre-eiffel", "Torre Eiffel", "da Torre Eiffel", "Paris", "em Paris", "de Paris"),
 ]
 
 # METRO E TRANSPORTE (05/12/2026). Mesmo gerador, duas diferencas:
@@ -131,6 +151,9 @@ def ponto(art):
 
 def frases(t, n=2, teto=320):
     """As primeiras frases de um campo, sem etiqueta, para a resposta curta."""
+    # etiqueta seguida de minuscula ("Fonte nao oficial este e o unico...") e
+    # ressalva da frase: fica, com dois-pontos. As outras saem.
+    t = re.sub(r'<span class="flag">(.*?)</span>\s*(?=[a-zà-ú])', r"\1: ", t)
     t = re.sub(r'<span class="flag">.*?</span>', "", t)
     partes = []
     for linha in t.split("<br>"):
@@ -140,7 +163,7 @@ def frases(t, n=2, teto=320):
     # A frase da fonte ("Fonte: pagina tal, consultada em...") abre quase todo
     # campo. No campo ela fica; na resposta curta e na descricao, nao: quem
     # perguntou o preco quer o preco, e a fonte esta logo abaixo, inteira.
-    partes = [p for p in partes if p and not re.match(r"(Fontes?|Mesma fonte)\b", p)]
+    partes = [p for p in partes if p and not re.match(r"(Fontes?|Mesma fonte)\b(?! não oficial)", p)]
     saida = ""
     for p in partes[:n]:
         if saida and len(saida) + len(p) > teto:
