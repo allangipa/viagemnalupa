@@ -51,6 +51,45 @@ PAGINAS = [
      "Sevilha", "em Sevilha", "de Sevilha"),
 ]
 
+# METRO E TRANSPORTE (05/12/2026). Mesmo gerador, duas diferencas:
+#   - o titulo, o h1 e a pergunta sao escritos aqui, porque o preco de capa
+#     do ponto nem sempre e a tarifa do metro (em Londres e o trem de Heathrow);
+#     todo numero deles e conferido contra a pagina de origem;
+#   - a origem pode ser a FICHA de custos (linhas da tabela, pelo rotulo),
+#     quando o guia nao tem um ponto de transporte: Barcelona e Lisboa.
+# So entram cidades com tarifa apurada. Paris, Madri, Roma e Nova York tem
+# "Nao apurado" na ficha; Santiago e Rio tem uma frase so.
+METRO = [
+    dict(slug="londres", pasta="metro", guia="metro-e-aeroporto", curto="Metrô", cidade="Londres",
+         onde="em Londres", de="de Londres", sobre="o metrô de Londres",
+         titulo="Metrô de Londres em 2026: Heathrow a £ 15,50 e o teto diário",
+         h1="Metrô de Londres: quanto custa em 2026",
+         pergunta="Quanto custa o metrô de Londres em 2026?"),
+    dict(slug="porto", pasta="metro", guia="metro-do-porto", curto="Metro", cidade="Porto",
+         onde="no Porto", de="do Porto", sobre="o metro do Porto",
+         titulo="Metro do Porto em 2026: € 1,40 a viagem, Andante Tour € 7,75",
+         h1="Metro do Porto: quanto custa em 2026",
+         pergunta="Quanto custa o metro do Porto em 2026?"),
+    dict(slug="sao-paulo", pasta="metro", guia="transporte", curto="Metrô", cidade="São Paulo",
+         onde="em São Paulo", de="de São Paulo", sobre="o metrô de São Paulo",
+         titulo="Metrô de São Paulo em 2026: R$ 5,40 e ônibus grátis no domingo",
+         h1="Metrô de São Paulo: quanto custa em 2026",
+         pergunta="Quanto custa o metrô de São Paulo em 2026?"),
+    dict(slug="barcelona", pasta="metro", ficha=[r"T-casual", r"Metrô do aeroporto"], curto="Metrô",
+         cidade="Barcelona", onde="em Barcelona", de="de Barcelona", sobre="o metrô de Barcelona",
+         nome="Metrô de Barcelona", tag="Transporte", preco="€ 13", nota="T-casual, 10 viagens; aeroporto, € 5,90",
+         titulo="Metrô de Barcelona em 2026: T-casual € 13, aeroporto € 5,90",
+         h1="Metrô de Barcelona: quanto custa em 2026",
+         pergunta="Quanto custa o metrô de Barcelona em 2026?"),
+    dict(slug="lisboa", pasta="metro", ficha=[r"Transporte", r"Cartão Navegante"], curto="Metrô",
+         cidade="Lisboa", onde="em Lisboa", de="de Lisboa", sobre="o metrô de Lisboa",
+         nome="Metrô e elétrico de Lisboa", tag="Transporte", preco="€ 1,72",
+         nota="a viagem no zapping; o cartão custa € 0,50",
+         titulo="Metrô de Lisboa em 2026: € 1,72 a viagem no zapping",
+         h1="Metrô de Lisboa: quanto custa em 2026",
+         pergunta="Quanto custa o metrô de Lisboa em 2026?"),
+]
+
 ARTIGO = re.compile(r'<article class="ponto" id="([^"]+)">(.*?)</article>', re.S)
 CAMPO = re.compile(r'<div class="campo[^"]*"><div class="rot">(.*?)</div><div class="val">(.*?)</div></div>', re.S)
 
@@ -69,7 +108,9 @@ def frases(t, n=2, teto=320):
     t = re.sub(r'<span class="flag">.*?</span>', "", t)
     partes = []
     for linha in t.split("<br>"):
-        partes += re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ú“€£])", C.limpa(linha))
+        # o guia do Porto traz as aspas como entidade (&#8220;): sem o unescape
+        # a descricao saia com &amp;#8220; no meta
+        partes += re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ú“€£])", H.unescape(C.limpa(linha)))
     # A frase da fonte ("Fonte: pagina tal, consultada em...") abre quase todo
     # campo. No campo ela fica; na resposta curta e na descricao, nao: quem
     # perguntou o preco quer o preco, e a fonte esta logo abaixo, inteira.
@@ -82,29 +123,65 @@ def frases(t, n=2, teto=320):
     return saida
 
 
+def linhas_da_ficha(ficha, rotulos, slug):
+    """[(rotulo da linha + o que ela mostra, texto da linha)] das linhas da ficha cujo 1o campo casa."""
+    saida = []
+    for pad in rotulos:
+        for m in re.finditer(r"<tr[^>]*>\s*<td>(.*?)</td>\s*<td[^>]*>(.*?)</td>\s*<td>(.*?)</td>\s*</tr>", ficha, re.S):
+            if re.match(pad, C.limpa(m.group(1))):
+                saida.append(("%s: %s" % (C.limpa(m.group(1)), C.limpa(m.group(2))),
+                              re.sub(r"\s+", " ", m.group(3)).strip()))
+                break
+        else:
+            sys.exit("PARADO: a ficha de %s nao tem mais a linha '%s'" % (slug, pad))
+    return saida
+
+
 def gera(cfg):
-    slug, pid, pasta, curto, da, cidade, onde, de = cfg
+    if isinstance(cfg, dict):
+        m = cfg
+        slug, pasta, curto, cidade, onde, de = m["slug"], m["pasta"], m["curto"], m["cidade"], m["onde"], m["de"]
+        pid = m.get("guia")
+    else:
+        m = None
+        slug, pid, pasta, curto, da, cidade, onde, de = cfg
     base = os.path.join(RAIZ, "destinos", slug)
     guia = le(os.path.join(base, "index.html"))
     molde = os.path.join(base, "quanto-custa", "index.html")
     artigos = ARTIGO.findall(guia)
-    art = dict(artigos).get(pid)
-    if art is None:
-        sys.exit("PARADO: o guia de %s nao tem mais o ponto %s" % (slug, pid))
-    nome, tag, preco, nota = ponto(art)
-    campos = CAMPO.findall(art)
+    art = ""
+    if pid:
+        art = dict(artigos).get(pid)
+        if art is None:
+            sys.exit("PARADO: o guia de %s nao tem mais o ponto %s" % (slug, pid))
+        nome, tag, preco, nota = ponto(art)
+        campos = CAMPO.findall(art)
+        origem = C.limpa(guia)
+    else:
+        ficha = le(molde)
+        nome, tag, preco, nota = m["nome"], m["tag"], m["preco"], m["nota"]
+        campos = linhas_da_ficha(ficha, m["ficha"], slug)
+        origem = C.limpa(ficha)
     if not preco or not campos:
-        sys.exit("PARADO: o ponto %s/%s ficou sem preco ou sem campos" % (slug, pid))
+        sys.exit("PARADO: %s/%s ficou sem preco ou sem campos" % (slug, pasta))
 
     url = "%s/destinos/%s/%s/" % (SITE, slug, pasta)
-    titulo = "Ingresso %s em 2026: %s" % (da, preco)
-    if nota and len(titulo) + len(nota) + 2 <= 62:
-        titulo += ", " + nota
     primeiro = frases(campos[0][1], 2, 150)
-    descricao = "Quanto custa o ingresso %s em 2026: %s%s. %s" % (da, preco, (" — " + nota) if nota else "", primeiro)
     resposta = "%s%s. %s" % (preco, (", " + nota) if nota else "", frases(campos[0][1]))
+    if m:
+        titulo, h1, pergunta, sobre, olho = m["titulo"], m["h1"], m["pergunta"], m["sobre"], "O transporte"
+        descricao = "%s %s%s. %s" % (pergunta, preco, (" — " + nota) if nota else "", primeiro)
+        # titulo, h1, preco e nota escritos a mao: cada numero tem de estar na origem
+        C.confere_numeros(" ".join((titulo, h1, preco, nota)), origem + " 2026", "%s/%s: titulo" % (slug, pasta))
+    else:
+        titulo = "Ingresso %s em 2026: %s" % (da, preco)
+        if nota and len(titulo) + len(nota) + 2 <= 62:
+            titulo += ", " + nota
+        h1, pergunta, sobre, olho = ("Ingresso %s: preço e regras em 2026" % da,
+                                     "Quanto custa o ingresso %s em 2026?" % da, "o ingresso %s" % da, "O ingresso")
+        descricao = "Quanto custa o ingresso %s em 2026: %s%s. %s" % (da, preco, (" — " + nota) if nota else "", primeiro)
 
-    fig = re.search(r'<figure class="foto">.*?</figure>', art, re.S)
+    fig = re.search(r'<figure class="foto">.*?</figure>', art, re.S) if art else None
     if fig:
         figura = fig.group(0).replace("../../assets/", SOBE + "assets/").replace(
             '<figure class="foto">', '<figure class="hero-capa">').replace(' loading="lazy"', ' fetchpriority="high"')
@@ -117,9 +194,9 @@ def gera(cfg):
         alt = H.unescape(acha(r'<meta property="og:image:alt" content="([^"]*)"', f, "o alt da ficha").group(1))
     cabeca, pe = C.esqueleto(molde, titulo, descricao, url, img, alt)
 
-    perguntas = [("Quanto custa o ingresso %s em 2026?" % da, resposta)]
+    perguntas = [(pergunta, resposta)]
     for rot, val in campos:
-        if re.search(r"hor[áa]rio", C.limpa(rot), re.I):
+        if not m and re.search(r"hor[áa]rio", C.limpa(rot), re.I):
             perguntas.append(("Qual é o horário %s?" % da, frases(val)))
             break
 
@@ -134,35 +211,37 @@ def gera(cfg):
 
     painel = (
         '<div class="painel">'
-        '<div class="pcel"><span class="rotp">Ingresso</span><span class="big c">%s</span>'
+        '<div class="pcel"><span class="rotp">%s</span><span class="big c">%s</span>'
         '<span class="sub">%s</span></div>'
         '<div class="pcel"><span class="rotp">O que é</span><span class="big">%s</span>'
-        '<span class="sub">%s, no guia %s.</span></div>'
-        '</div>' % (H.escape(preco), H.escape(nota), H.escape(tag or curto), H.escape(nome), de))
+        '<span class="sub">%s, %s.</span></div>'
+        '</div>' % ("Tarifa" if m else "Ingresso", H.escape(preco), H.escape(nota), H.escape(tag or curto),
+                    H.escape(nome), ("na ficha de custos %s" if (m and not pid) else "no guia %s") % de))
 
     partes = [
         '<main id="conteudo">\n<div class="faixa"><div class="wrap wrap-estreito">\n',
         '<p class="migalhas"><a href="%s">Início</a> › <a href="../../">Destinos</a> › '
         '<a href="../">%s</a> › %s</p>\n' % (SOBE, cidade, curto),
-        '<div class="hero">\n  <span class="eyebrow">O ingresso</span>\n  <h1>Ingresso %s: preço e regras em 2026</h1>\n'
-        '  <p>%s</p>\n%s</div>\n' % (da, resposta, C.assinatura()),
+        '<div class="hero">\n  <span class="eyebrow">%s</span>\n  <h1>%s</h1>\n'
+        '  <p>%s</p>\n%s</div>\n' % (olho, h1, resposta, C.assinatura()),
         figura, "\n", painel, '\n<div style="height:clamp(1.4rem,3vw,2.2rem)"></div>\n</div></div>\n\n',
         '<div class="wrap wrap-estreito">\n',
     ]
     for k, (rot, val) in enumerate(campos):
-        partes.append(C.campo(rot.strip(), "campo-%d" % (k + 1), nome if k == 0 else "No guia %s" % de,
+        partes.append(C.campo(rot.strip(), "campo-%d" % (k + 1),
+                              nome if k == 0 else ("Na ficha de custos %s" if (m and not pid) else "No guia %s") % de,
                               C.paragrafos(val)))
     partes += [
         '<section class="bloco" id="outros">\n  <div class="bloco-head"><span class="eyebrow">Na mesma viagem</span>'
         '<h2>Os outros pontos %s, com o preço de cada um</h2></div>\n'
         '  <div class="tabwrap"><table><thead><tr><th>Ponto</th><th>Preço</th><th>Nota</th></tr></thead>'
         '<tbody>%s</tbody></table></div>\n</section>\n\n' % (de, outros),
-        C.faq_html(perguntas, "o ingresso %s" % da), "\n",
+        C.faq_html(perguntas, sobre), "\n",
         C.continua(irmas, de, pasta),
         C.reserva(guia, slug, onde, pasta, ""),
         '</div>\n',
     ]
-    fonte = C.limpa(guia) + " 2026"
+    fonte = origem + " 2026"
     for q, a in perguntas:
         C.confere_numeros(a, fonte, "%s/%s: %s" % (slug, pasta, q))
     cabeca = cabeca.replace("</head>", ld(C.faq_ld(perguntas)) + ld(C.migalhas(slug, cidade, curto, url)) + "</head>", 1)
@@ -170,8 +249,13 @@ def gera(cfg):
 
 
 def main(aplica):
-    for cfg in PAGINAS:
-        slug, pid, pasta, curto, da = cfg[:5]
+    for cfg in PAGINAS + METRO:
+        if isinstance(cfg, dict):
+            slug, pid, pasta = cfg["slug"], cfg.get("guia"), cfg["pasta"]
+            texto = "Página completa: %s, com as tarifas e os outros pontos da cidade" % cfg["h1"].split(":")[0]
+        else:
+            slug, pid, pasta, curto, da = cfg[:5]
+            texto = "Página completa do ingresso %s: preço, regras e os outros pontos da cidade" % da
         alvo, pagina = gera(cfg)
         mudou = (not os.path.isfile(alvo)) or le(alvo) != pagina
         print("   %-46s %6d bytes  %s" % (os.path.relpath(alvo, RAIZ).replace(os.sep, "/"), len(pagina.encode("utf-8")),
@@ -181,8 +265,7 @@ def main(aplica):
             C.escreve(alvo, pagina)
         g = os.path.join(RAIZ, "destinos", slug, "index.html")
         h = le(g)
-        h2 = C.liga_no_ponto(h, pid, pasta + "/", "Página completa do ingresso %s: preço, regras e os outros pontos "
-                             "da cidade" % da)
+        h2 = C.liga_no_ponto(h, pid, pasta + "/", texto) if pid else h
         if h2 != h:
             print("      guia de %s: ligação nova  %s" % (slug, "escrito" if aplica else "SO MOSTRANDO"))
             if aplica:

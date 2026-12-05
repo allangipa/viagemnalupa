@@ -568,3 +568,7 @@ foto e cada campo — mais a tabela dos outros pontos da cidade. Não tem texto 
 - A resposta curta e a descrição pulam a frase "Fonte: …" que abre os campos; no campo ela fica.
 - **Regerar um guia apaga a ligação** "Página completa do ingresso…" que este script põe no ponto.
   Rode-o de novo depois de regerar um guia que esteja em `PAGINAS`.
+- **Metrô e transporte** (`/destinos/<slug>/metro/`) saem do mesmo script, pela lista `METRO`. O título,
+  o h1 e a pergunta são escritos lá (e cada número é conferido contra a origem), porque o preço de capa
+  do ponto nem sempre é a tarifa do metrô. A origem pode ser o ponto do guia (`guia=`) ou linhas da
+  ficha de custos (`ficha=[rótulos]`), quando o guia não tem ponto de transporte.
