@@ -63,7 +63,13 @@ CIDADES = {
     "londres":       ("Londres", "em Londres", "de Londres"),
     "florianopolis": ("Florianópolis", "em Florianópolis", "de Florianópolis"),
     "foz-do-iguacu": ("Foz do Iguaçu", "em Foz do Iguaçu", "de Foz do Iguaçu"),
+    # Roma e Paris: a taxa esta numa linha comum da tabela (data-tipo="ingresso"),
+    # fora da soma. O quarto item e o rotulo da linha, para acha-la.
+    "roma":          ("Roma", "em Roma", "de Roma", "Contributo di soggiorno"),
+    "paris":         ("Paris", "em Paris", "de Paris", "Taxe de séjour"),
 }
+# Miami fica de fora: a ficha so tem uma frase sobre os impostos da diaria
+# (13% a 14% e resort fee), dentro da nota da calculadora. Nao da uma pagina.
 
 # o estado do NAO_COBRAM vira a resposta curta
 CURTA = {
@@ -100,8 +106,10 @@ def outros(slug, n=4):
     return saida
 
 
-def linha_da_ficha(ficha, slug):
-    m = re.search(r'<tr([^>]*data-tipo="taxa"[^>]*)>\s*<td>(.*?)</td>\s*<td[^>]*>(.*?)</td>\s*<td>(.*?)</td>\s*</tr>',
+def linha_da_ficha(ficha, slug, rotulo=None):
+    onde = r'[^>]*' if rotulo else r'[^>]*data-tipo="taxa"[^>]*'
+    primeira = re.escape(H.escape(rotulo, quote=False)) if rotulo else r'.*?'
+    m = re.search(r'<tr(%s)>\s*<td>(%s)</td>\s*<td[^>]*>(.*?)</td>\s*<td>(.*?)</td>\s*</tr>' % (onde, primeira),
                   ficha, re.S)
     if not m:
         sys.exit("PARADO: a ficha de %s nao tem mais a linha de taxa" % slug)
@@ -114,13 +122,14 @@ def linha_da_ficha(ficha, slug):
 
 
 def gera(slug):
-    nome, onde, de = CIDADES[slug]
+    nome, onde, de = CIDADES[slug][:3]
+    rotulo = CIDADES[slug][3] if len(CIDADES[slug]) > 3 else None
     base = os.path.join(RAIZ, "destinos", slug)
     molde = os.path.join(base, "quanto-custa", "index.html")
     ficha = le(molde)
     guia = le(os.path.join(base, "index.html"))
     cobra, taxa, valor, resumo = entrada(slug)
-    item, mostra, obs, noite, teto = linha_da_ficha(ficha, slug)
+    item, mostra, obs, noite, teto = linha_da_ficha(ficha, slug, rotulo)
     cfg = json.loads(acha(r'<script type="application/json" class="calc-cfg">(.*?)</script>', ficha, "o cfg").group(1))
     moeda, dec = cfg["moeda"], cfg.get("dec", 2)
 
