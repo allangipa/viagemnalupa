@@ -1,4 +1,4 @@
-# Fila de destinos novos do site: um par a cada duas semanas (ritmo revisto em 19/11/2026)
+# Fila de destinos novos do site: um par por semana, aos sábados (ritmo revisto em 05/12/2026)
 
 Aprovada pelo Allan em 15/11/2026, com **dois destinos por semana**, um nacional e um
 internacional. O site tinha 28 destinos publicados nessa data, e a home não tinha mais o bloco
@@ -10,17 +10,24 @@ Console de 19/11 mostrou que o gargalo é clique e indexação, não falta de p�
 impressões em três meses, posição média 8, CTR de 0,7%, e nenhum link de fora. As semanas sem
 destino novo vão para páginas de pergunta só, títulos e a página de taxas. A ordem não mudou.
 
-| Par | Semana do lançamento | Nacional | Internacional |
-|---|---|---|---|
-| 1 | 16 a 22/11 (no ar desde 15/11) | São Paulo | Aruba |
-| 2 | 30/11 a 06/12 | Porto de Galinhas (com Recife) | Tóquio |
-| 3 | 14 a 20/12 | Natal | Cidade do Cabo |
-| 4 | 28/12 a 03/01 | Chapada dos Veadeiros | Seul |
-| 5 | 11 a 17/01 | Porto Seguro | Hong Kong |
-| 6 | 25 a 31/01 | Lençóis Maranhenses | Jericoacoara (página própria; hoje está dentro de Fortaleza) |
-| 7 | 08 a 14/02 | João Pessoa | Ushuaia |
+**Ritmo revisto de novo em 05/12/2026, a pedido do Allan: um par por semana, sempre aos sábados.**
+O par 3 saiu adiantado, em 05/12, e os de dezembro ficaram assim:
 
-Com o intervalo novo, a Chapada dos Veadeiros cairia em fevereiro e perderia o réveillon, que era
+| Par | Lançamento | Nacional | Internacional |
+|---|---|---|---|
+| 1 | no ar desde 15/11 | São Paulo | Aruba |
+| 2 | no ar desde 27/11 | Porto de Galinhas (com Recife) | Tóquio |
+| 3 | no ar desde 05/12 (sábado) | Natal | Cidade do Cabo |
+| 4 | sábado, 12/12 | Chapada dos Veadeiros | Seul |
+| 5 | sábado, 19/12 | Porto Seguro | Hong Kong |
+| 6 | sábado, 26/12 | Lençóis Maranhenses | Jericoacoara (página própria; hoje está dentro de Fortaleza) |
+| 7 | sábado, 02/01/2027 | João Pessoa | Ushuaia |
+
+A ordem não mudou. A Chapada dos Veadeiros sai em 12/12, antes do réveillon, que era o motivo da
+data dela. Com o par 7 a fila aprovada acaba: de 09/01 em diante é preciso escolher destinos novos
+(a reserva está mais abaixo).
+
+Histórico da troca de 19/11, com o ritmo quinzenal de então: Com o intervalo novo, a Chapada dos Veadeiros cairia em fevereiro e perderia o réveillon, que era
 o motivo da data dela: em 19/11/2026 o Allan aprovou trocá-la com João Pessoa, e ela passou ao par
 4, na semana do réveillon. João Pessoa foi para o par 7, ainda no verão. Ushuaia continua dentro
 da temporada (dezembro a março).

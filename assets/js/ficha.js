@@ -122,6 +122,26 @@
   /* A viagem acompanha o leitor entre as cidades: os campos entram na URL
      e os links das outras cidades carregam os mesmos parâmetros. Quem clica
      em "Santiago" não precisa digitar as datas de novo. */
+  /* Datas de abertura: saem dos dias apurados da ficha, nunca de uma data
+     fixa no HTML. Antes, toda ficha abria de 10 a 14/11/2026: cinco dias,
+     mesmo nas fichas de 3 e de 4 dias, e a calculadora abria com um total
+     diferente do texto (Natal, 5/12/2026: R$ 73 contra R$ 62,60). E a data,
+     parada no HTML, um dia fica no passado; aí a chegada vai para daqui a
+     30 dias. Vem antes do lerURL: data que chega pela URL manda. */
+  (function datasPadrao() {
+    if (!cIda || !cVolta || !(CFG.dias >= 1)) return;
+    function iso(d) {
+      return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) +
+             "-" + ("0" + d.getDate()).slice(-2);
+    }
+    var hoje = new Date();
+    hoje.setHours(12, 0, 0, 0);
+    var a = dt(cIda.value);
+    if (!a || isNaN(a) || a < hoje) a = new Date(hoje.getTime() + 30 * DIA);
+    cIda.value = iso(a);
+    cVolta.value = iso(new Date(a.getTime() + (CFG.dias - 1) * DIA));
+  })();
+
   var ISO = /^\d{4}-\d{2}-\d{2}$/;
   (function lerURL() {
     try {

@@ -395,7 +395,7 @@ def monta(slug):
         '      <label>Chegada\n'
         '        <input type="date" class="c-ida" value="2026-11-10" min="%s" max="2028-12-31"></label>\n'
         '      <label>Volta\n'
-        '        <input type="date" class="c-volta" value="2026-11-14" min="%s" max="2028-12-31"></label>\n'
+        '        <input type="date" class="c-volta" value="%s" min="%s" max="2028-12-31"></label>\n'
         '      <label>Pessoas\n'
         '        <input type="number" class="c-pes" min="1" max="8" step="1" value="1" inputmode="numeric"></label>%s\n'
         '    </div>\n'
@@ -406,7 +406,7 @@ def monta(slug):
         '  </div>\n'
         '  <script type="application/json" class="calc-cfg">%s</script>\n'
         '</section>\n'
-        % (f["intro"], barra_cidades(slug), hoje, hoje, seletor_hosp(f),
+        % (f["intro"], barra_cidades(slug), hoje, "2026-11-%02d" % (9 + f["dias"]), hoje, seletor_hosp(f),
            f["nota_calc"], json.dumps(cfg, ensure_ascii=False)))
 
     corpo = "".join(linha(*l) for l in f["linhas"])
