@@ -1088,3 +1088,46 @@ details.fundo .conta{font-family:"Archivo",system-ui,sans-serif; letter-spacing:
     border-bottom:1px solid #1B3148}
   .bar nav a.nav-cta{margin:.9rem 0 0; justify-content:center; border-radius:999px; border-bottom:0}
 }
+
+/* ============================================================
+   Cor de marca e cartoes de destino — 6/dez/2026
+   Segunda leva da comparacao visual com os concorrentes.
+
+   COR. No tema claro, todo controle "cheio" (botao principal, filtro
+   ativo) saia em ambar escurecido (#A96604), um marrom apagado. O ambar
+   escuro continua sendo a cor de LINK sobre fundo claro, onde precisa de
+   contraste; o que e preenchido passa a usar o ambar da marca (#FFB703)
+   com texto azul-tinta, igual ao botao Calculadora do cabecalho. No tema
+   escuro nada muda: la os dois ja eram estas cores.
+
+   Apagar este bloco devolve o desenho anterior.
+   ============================================================ */
+.chip[aria-pressed="true"], .btn, .sv-btn, .cc.atual, .cc-big.atual,
+.foto-btn:hover, .pg-hotel:hover, .idx-irmas a:hover,
+.idx-parceiros .parceiro:hover, .pular:focus,
+body .consentimento button.principal{
+  background:#FFB703; border-color:#FFB703; color:#0B1622}
+.btn:hover, .sv-btn:hover{background:#FFC94A; border-color:#FFC94A; color:#0B1622;
+  text-decoration:none}
+body .consentimento button.principal:hover{background:#FFC94A; color:#0B1622}
+
+/* rodape: a mesma faixa azul-tinta do cabecalho, fechando a pagina */
+footer.rodape{background:#0B1622; border-top:3px solid #FFB703; color:#E9EFED}
+footer.rodape p{color:#A9B9C3}
+footer.rodape b{color:#F4F7F6}
+footer.rodape a{color:#FFB703}
+footer.rodape a:focus-visible{outline-color:#FFB703}
+
+/* ---------- cartoes de destino (home e /destinos/) ----------
+   Foto maior, nome maior e menos texto a vista. O paragrafo do achado
+   continua inteiro no HTML; o cartao mostra tres linhas dele e o resto
+   esta no guia. O selo "Publicado" saiu de vista: todos os cartoes sao
+   de destino publicado, entao ele nao distinguia nada. */
+.dest-capa{aspect-ratio:3/2}
+.dest-capa figcaption{padding:1.6rem 1.15rem .95rem}
+.dest-capa h3{font-size:1.85rem}
+.dest-capa .tag-pub{display:none}
+.dest .achado{display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3;
+  line-clamp:3; overflow:hidden; flex:0 0 auto; padding-bottom:0; margin-bottom:1rem;
+  font-size:.95rem; line-height:1.5}
+.dest .paginas{margin-top:auto}
