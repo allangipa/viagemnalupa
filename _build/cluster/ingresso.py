@@ -91,6 +91,11 @@ PAGINAS = [
     ("gramado", "mini-mundo", "mini-mundo", "Mini Mundo", "do Mini Mundo", "Gramado", "em Gramado", "de Gramado"),
     ("granada", "catedral", "catedral", "Catedral", "da Catedral de Granada", "Granada", "em Granada", "de Granada"),
     ("cancun", "xcaret", "xcaret", "Xcaret", "do Xcaret", "Cancún", "em Cancún", "de Cancún"),
+    # Reapurados em 05/12/2026 antes de ganhar pagina.
+    ("fernando-de-noronha", "ingresso-do-parque", "ingresso-do-parque", "Ingresso do parque", "do Parque Nacional de Noronha", "Fernando de Noronha", "em Fernando de Noronha", "de Fernando de Noronha"),
+    ("foz-do-iguacu", "parque-das-aves", "parque-das-aves", "Parque das Aves", "do Parque das Aves", "Foz do Iguaçu", "em Foz do Iguaçu", "de Foz do Iguaçu"),
+    ("barcelona", "la-pedrera", "la-pedrera", "La Pedrera", "de La Pedrera", "Barcelona", "em Barcelona", "de Barcelona"),
+    ("buenos-aires", "teatro-colon", "teatro-colon", "Teatro Colón", "do Teatro Colón", "Buenos Aires", "em Buenos Aires", "de Buenos Aires"),
     ("santiago", "sky-costanera", "sky-costanera", "Sky Costanera", "do Sky Costanera", "Santiago", "em Santiago", "de Santiago"),
 ]
 

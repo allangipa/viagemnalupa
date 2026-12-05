@@ -284,28 +284,34 @@ BARCELONA = {
             "nome": "La Pedrera (Casa Milà)",
             "tag": "Casa de Gaudí",
             "preco_val": "desde € 29",
-            "preco_nota": "tarifa “Essential” válida até 1/11/2026",
+            "preco_nota": "visita Essential; 10% de desconto em dezembro; menor de 12 não paga",
             "campos": [
                 ("Valor da entrada",
                  "Fonte: página de ingressos do site oficial (lapedrera.com), "
-                 "consultada em 18/out/2026. <b>Todos os preços estão como “From”.</b><br>"
+                 "relida em 5/dez/2026. <b>Todos os preços estão como “From”.</b><br>"
                  "<b>La Pedrera Essential: desde € 29</b>, 9h às 17h30, com videoguia em "
-                 "11 línguas — pátios, apartamento, sótão e terraço. <b>Marcada como "
-                 "“Until 01/11/26”.</b><br>"
-                 "<b>Sunset: desde € 25</b>, 17h30 às 20h30, mesmo conteúdo.<br>"
-                 "<b>Night Experience: desde € 39,50</b>, sessões das 20h40 às 22h20, "
+                 "11 línguas — pátios, apartamento, sótão e terraço. A página anuncia "
+                 "<b>“10% discount in December”</b>.<br>"
+                 "<b>Night Experience: desde € 39,50</b>, sessões das 19h às 20h20, "
                  "guiada, com espetáculo no terraço e taça de cava.<br>"
+                 "<b>Sunrise: desde € 39,50</b>, das 8h às 9h, guiada, antes de o prédio "
+                 "abrir ao público.<br>"
+                 "<b>Art Season: desde € 35</b>, a visita geral com a exposição "
+                 "temporária.<br>"
                  "<b>Open Date: desde € 45</b> — a única sem dia marcado.<br>"
+                 "<b>Sunset: desde € 25</b>, 17h30 às 20h30 — mas <b>a página só a oferece "
+                 "“From 26/02/2027”</b>. No inverno, não há.<br>"
                  "<b>Menor de 12 anos não paga</b> em todas, menos na Premium (€ 120, "
                  "máximo 6 pessoas).<br>"
-                 "<b>Combinados a € 42:</b> Pedrera + Sant Pau, ou Pedrera + Palau de "
-                 "la Música — ambos saem mais baratos que as duas entradas separadas."),
+                 "<b>Combinados:</b> Pedrera + Sant Pau ou Pedrera + Palau de la Música, "
+                 "<b>€ 42</b> cada — ambos saem mais baratos que as duas entradas "
+                 "separadas; Pedrera + Teatro-Museu Dalí, € 44,50."),
                 ("O que não está publicado",
                  FLAG % "Lacuna declarada" +
                  "<b>não há preço reduzido de estudante ou de maior de 65 na página</b>, "
                  "só o “From” de cada modalidade e a gratuidade até 11 anos.<br>"
-                 "E a data <i>“Until 01/11/26”</i> da Essential diz que <b>a tarifa de "
-                 "€ 29 tem prazo</b>. Depois de 1º de novembro de 2026, confira."),
+                 "Em outubro de 2026 a Essential trazia a marca <i>“Until 01/11/26”</i>. "
+                 "<b>A marca saiu e o “From € 29” segue</b>, sem prazo publicado."),
                 ("Onde fica",
                  mapa("La Pedrera - Casa Milà, Passeig de Gràcia 92, 08008 Barcelona, Espanha")),
             ],

@@ -16,7 +16,7 @@ doze linhas cheias.
 OS DOIS NUMEROS DO CARTAO
 --------------------------
 As duas cobrancas de quem chega, em cinco dias: a TPA (R$ 520,50) e o
-ingresso do Parque (R$ 192). O destacado e a soma, R$ 712,50.
+ingresso do Parque (R$ 196,50, desde 1/11/2026). O destacado e a soma, R$ 717,00.
 """
 import importlib.util
 import io
@@ -49,11 +49,11 @@ CAPAS = {
 RESUMO = {
     "fernando-de-noronha": dict(
         numeros=[("TPA, 5 dias", "R$ 520,50", False),
-                 ("TPA + Parque, antes de qualquer passeio", "R$ 712,50", True)],
+                 ("TPA + Parque, antes de qualquer passeio", "R$ 717,00", True)],
         achado=("<b>A taxa ambiental barateia por dia até o 10º dia e dispara no 11º</b>, "
                 "que sozinho custa R$ 126,95 — mais que o primeiro. <b>E são duas "
                 "cobranças antes de qualquer passeio:</b> em cinco dias, R$ 520,50 de TPA "
-                "e R$ 192 de ingresso do Parque.")),
+                "e R$ 196,50 de ingresso do Parque.")),
 }
 
 

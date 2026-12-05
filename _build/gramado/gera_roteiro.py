@@ -100,8 +100,8 @@ ROTEIROS = {
             ("b", "Natal Luz: quatro espetáculos cobram, cinco atrações não",
              "<p>De <b>22 de outubro de 2026 a 17 de janeiro de 2027</b>. Os pagos: o "
              "<b>Grande Desfile</b> (inteira R$ 420), o <b>Nativitaten</b> (R$ 360) e dois "
-             "shows no Palácio dos Festivais (R$ 120 cada). <b>O lote com 5% de "
-             "desconto acaba em 21 de outubro.</b></p>"
+             "shows no Palácio dos Festivais (R$ 120 cada). O lote com 5% de "
+             "desconto acabou em 21 de outubro.</p>"
              "<p>Os gratuitos: a <b>Vila de Natal</b> (todo dia, 9h às 21h), o <b>Show de "
              "Acendimento</b> (todo dia, 20h), a <b>Parada de Natal</b> (sexta a domingo, "
              "15h), o <b>palco da Rua Coberta</b> (terça a domingo, 18h30) e o "

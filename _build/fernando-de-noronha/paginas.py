@@ -48,7 +48,7 @@ NOME = "Fernando de Noronha"
 GUIA = os.path.join(RAIZ, "destinos", SLUG, "index.html")
 MOLDE = os.path.join(RAIZ, "destinos", SLUG, "quanto-custa", "index.html")
 FONTE_TPA = le(os.path.join(AQUI, "fontes", "tpa-tabela-2026-20261029.txt"))
-FONTE_PARQUE = le(os.path.join(AQUI, "fontes", "parnamar-visitante-20261029.txt"))
+FONTE_PARQUE = le(os.path.join(AQUI, "fontes", "parnamar-visitante-20261205.txt"))
 CREDITOS = json.loads(le(os.path.join(AQUI, "fotos-creditos.json")))
 PONTOS = {p["id"]: p for p in _d.NORONHA["pontos"]}
 
@@ -129,7 +129,7 @@ def tpa(guia):
     parque = num(acha(r"Brasileiros têm desconto de 50%, custando R\$ ([\d,]+)\.", FONTE_PARQUE,
                       "o ingresso do brasileiro").group(1))
     parque_geral = num(acha(r"o ingresso tem o valor de R\$ ([\d,]+)\.", FONTE_PARQUE, "o ingresso geral").group(1))
-    novo = num(acha(r"brasileiros de R\$ 192 para R\$ ([\d,]+);", FONTE_PARQUE, "o reajuste").group(1))
+    antigo = num(acha(r"brasileiros R\$ ([\d,]+)\. O reajuste", FONTE_PARQUE, "o valor anterior").group(1))
     acha(r"(Menores de 12 anos de idade e brasileiros \(as\) maiores de 60 anos)", FONTE_PARQUE, "a isencao")
     acha(r"(cartão de crédito emitido em país diferente do Brasil, o pagamento da TPA só poderá ocorrer no "
          r"balcão do aeroporto)", FONTE_TPA, "o cartao estrangeiro")
@@ -221,13 +221,13 @@ def tpa(guia):
         '<section class="bloco" id="com-o-parque">\n  <div class="bloco-head"><span class="eyebrow">A outra '
         'cobrança</span><h2>TPA e ingresso do Parque, somados</h2><p>O ingresso do Parque Nacional Marinho é do '
         'ICMBio, não do Distrito: %s para brasileiro e %s para o público geral, <b>válido por 10 dias</b> '
-        '(Portaria ICMBio 4.423/2025, página consultada em %s). Menor de 12 anos e brasileiro acima de 60 não '
+        '(Portaria ICMBio 4.932/2026, página relida em 5 de dezembro de 2026). Menor de 12 anos e brasileiro acima de 60 não '
         'pagam o ingresso — mas pagam a TPA.</p></div>\n'
         '  <ul class="plain">%s</ul>\n'
-        '  <p style="color:var(--nevoa);font-size:.9rem"><span class="flag">Muda em 1º de novembro</span> a '
-        'imprensa, citando o ICMBio, dá %s para brasileiro a partir de 1º/11/2026. As somas acima usam o valor '
-        'da página oficial.</p>\n</section>\n\n'
-        % (reais(parque), reais(parque_geral), _d.APURACAO, "".join(combo(d) for d in (3, 5, 7, 10)), reais(novo)),
+        '  <p style="color:var(--nevoa);font-size:.9rem"><span class="flag">Subiu em 1º de novembro</span> até '
+        '31 de outubro de 2026 o ingresso do brasileiro custava %s. As somas acima usam o valor novo, da '
+        'página oficial.</p>\n</section>\n\n'
+        % (reais(parque), reais(parque_geral), "".join(combo(d) for d in (3, 5, 7, 10)), reais(antigo)),
         '<section class="bloco" id="pagar">\n  <div class="bloco-head"><span class="eyebrow">Na prática</span>'
         '<h2>Como pagar, e o dia a mais que sai em dobro</h2></div>\n'
         '  <ul class="plain"><li><b>Antes do embarque</b>, pela internet, com cartão de crédito ou boleto — ou no '

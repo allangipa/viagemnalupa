@@ -111,21 +111,22 @@ GRAMADO = {
             "nome": "Natal Luz: os quatro espetáculos pagos",
             "tag": "Evento",
             "preco_val": "R$ 120 a R$ 420",
-            "preco_nota": "inteira; 5% a menos até 21 de outubro",
+            "preco_nota": "inteira; meia a partir de R$ 60; 10% no cartão Bradesco",
             "campos": [
                 ("Valor dos ingressos",
                  "Fonte: site oficial do 41º Natal Luz de Gramado "
-                 "(natalluzdegramado.com.br), consultado em 18/out/2026.<br>"
+                 "(natalluzdegramado.com.br), consultado em 18/out/2026 e relido em "
+                 "5/dez/2026, com os mesmos preços.<br>"
                  "<b>O Grande Desfile de Natal</b>, na Expogramado: <b>inteira R$ 420</b>; "
                  "“a partir de R$ 210” (a meia).<br>"
                  "<b>Nativitaten</b>, no Serra Park: <b>inteira R$ 360</b>; a partir de "
                  "R$ 180.<br>"
                  "<b>O Brilho do Natal</b> e <b>Natal Luz In Concert</b>, no Palácio dos "
                  "Festivais: <b>inteira R$ 120</b> cada; a partir de R$ 60.<br>"
-                 "<b>O lote atual tem 5% de desconto e acaba em 21 de outubro</b> — o site: "
-                 "<i>“Este é o lote com 5% de desconto, e ele termina em 21 out.”</i> Nele, o "
-                 "desfile sai por R$ 399, o Nativitaten por R$ 342 e os shows por R$ 114. "
-                 "Há ainda 10% para cartão Bradesco, somados depois."),
+                 "<b>O lote com 5% de desconto acabou em 21 de outubro</b>; em 5/dez/2026 a "
+                 "página não anunciava outro.<br>"
+                 "<b>Segue o desconto de 10% para cartão de crédito Bradesco, Digio, Next "
+                 "e Bradescard</b>, só no ingresso inteiro, até 4 por cliente."),
                 ("As datas",
                  "<b>De 22 de outubro de 2026 a 17 de janeiro de 2027</b>, segundo o "
                  "site oficial. É a 41ª edição.<br>"

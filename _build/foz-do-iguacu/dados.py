@@ -321,22 +321,24 @@ FOZ = {
             "grupo": "g3",
             "nome": "Parque das Aves",
             "tag": "Parque",
-            "preco_val": "R$ 110",
-            "preco_nota": "meia R$ 55; preço válido até 30/11/2026",
+            "preco_val": "R$ 120",
+            "preco_nota": "meia R$ 60; preço válido até 30/6/2027",
             "campos": [
                 ("Valor da entrada",
                  "Fonte: página de valores do site oficial (parquedasaves.com.br), "
-                 "consultada em 29/out/2026.<br>"
-                 "<b>Integral, brasileiros e estrangeiros: R$ 110,00.</b><br>"
-                 "<b>Meia-entrada: R$ 55,00.</b><br>"
+                 "relida em 5/dez/2026.<br>"
+                 "<b>Integral, brasileiros e estrangeiros: R$ 120,00.</b><br>"
+                 "<b>Meia-entrada: R$ 60,00.</b><br>"
                  "<b>Criança até 8 anos não paga</b>, com o responsável.<br>"
                  "<b>Ingresso Comunidade: R$ 15,00</b>, para morador das cidades vizinhas ao "
-                 "Parque Nacional.<br>"
-                 "<b>A própria página avisa: “Preços válidos até 30/11/2026.”</b> Quem vai "
-                 "em dezembro, confira de novo."),
+                 "Parque Nacional, só na bilheteria.<br>"
+                 "<b>A própria página avisa: “Preços válidos até 30/06/2027.”</b><br>"
+                 "<b>Subiu:</b> em 29/out/2026 a inteira era R$ 110,00 e a meia, R$ 55,00, "
+                 "com validade até 30 de novembro."),
                 ("O que é cobrado à parte",
-                 "<b>Estacionamento: R$ 60,00</b> a diária, das 8h às 18h30. Armário: "
-                 "R$ 30,00 por ficha. Carrinho de criança: R$ 30,00."),
+                 "Mesma página, em 5/dez/2026. <b>Estacionamento: R$ 60,00</b> a diária, "
+                 "das 8h às 18h30. <b>Armário: R$ 35,00</b> por ficha. O carrinho de "
+                 "criança custava R$ 30,00 em 29/out/2026, e não relemos esse valor."),
                 ("Dias e horários",
                  "<b>Todos os dias, das 8h30 às 16h30.</b> Fica na Avenida das Cataratas, "
                  "perto da entrada do Parque Nacional — dá para fazer os dois no mesmo "

@@ -214,9 +214,9 @@ ROTEIROS = {
 
             ("Segunda — o dia que fecha os museus fica para o que abre",
              "<b>Picasso e MNAC fecham toda segunda.</b> Por isso o último dia é de "
-             "<b>La Pedrera</b>, que abre: a visita Essential custa <b>desde € 29</b> "
-             "até 1º de novembro de 2026, das 9h às 17h30, com videoguia; a Sunset, "
-             "das 17h30 às 20h30, desde € 25. Menor de 12 não paga, e o site não "
+             "<b>La Pedrera</b>, que abre: a visita Essential custa <b>desde € 29</b>, "
+             "das 9h às 17h30, com videoguia; a Sunset, das 17h30 às 20h30, desde "
+             "€ 25, só é vendida a partir de 26/2/2027. Menor de 12 não paga, e o site não "
              "publica preço de estudante nem de maior de 65. <b>À tarde, o Museu do "
              "Barça</b>: <b>desde € 28</b>, com o “mirante das obras” — o Spotify Camp "
              "Nou segue em reforma e <b>o tour clássico do estádio não está à venda</b> "
@@ -225,8 +225,8 @@ ROTEIROS = {
              "troca este ponto</b> pelo Sant Pau, se não foi na sexta, ou pela "
              "entrada básica de € 2 do MNAC — que, numa segunda, também está fechado. "
              "Fica o Sant Pau.",
-             ["La Pedrera · desde € 29 · até 1/11/2026",
-              "Sunset · desde € 25 · 17h30–20h30",
+             ["La Pedrera · desde € 29 · 9h–17h30",
+              "Sunset · desde € 25 · só a partir de 26/2/2027",
               "Museu do Barça · desde € 28 · mirante das obras",
               "Tour do estádio não está à venda",
               "Picasso e MNAC fechados na segunda"]),

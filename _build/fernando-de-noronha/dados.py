@@ -14,14 +14,15 @@ cobrado em dobro (Lei 11.704, art. 86).
 O SEGUNDO: DUAS COBRANCAS ANTES DE QUALQUER PASSEIO
 --------------------------------------------------------------------------
 TPA (Distrito, estadual) e ingresso do Parque Nacional Marinho (ICMBio,
-federal) sao coisas diferentes. Cinco dias: R$ 520,50 + R$ 192,00 =
-R$ 712,50 por pessoa so para estar na ilha e entrar no Parque.
+federal) sao coisas diferentes. Cinco dias: R$ 520,50 + R$ 196,50 =
+R$ 717,00 por pessoa so para estar na ilha e entrar no Parque.
 
-O TERCEIRO: O INGRESSO DO PARQUE MUDA EM 1o DE NOVEMBRO
+O TERCEIRO: O INGRESSO DO PARQUE MUDOU EM 1o DE NOVEMBRO
 --------------------------------------------------------------------------
-A pagina do ICMBio diz R$ 192 (Portaria 4.423/2025). A imprensa (Brasilturis,
-27/10/2026), citando o ICMBio, da R$ 196,50 a partir de 1/11/2026. A ficha
-usa o da pagina oficial e diz o outro.
+Em 29/10/2026 a pagina do ICMBio dizia R$ 192 (Portaria 4.423/2025) e a
+imprensa antecipava R$ 196,50 a partir de 1/11/2026. Relida em 5/12/2026, a
+pagina oficial ja traz R$ 196,50 (Portaria 4.932, de 15/10/2026) e a
+bilheteria ate as 21h. Guia, ficha, roteiro e pagina da TPA usam o novo.
 
 O QUE FICOU SEM RESPOSTA, E ESTA DITO EM CADA FICHA
 --------------------------------------------------------------------------
@@ -69,7 +70,7 @@ NORONHA = {
                  "Taxa de Preservação Ambiental fica mais barata por dia até o 10º dia e "
                  "dispara no 11º</b>, que sozinho custa R$ 126,95, mais que o primeiro. "
                  "<b>E há duas cobranças antes de qualquer passeio</b>: em cinco dias, "
-                 "R$ 520,50 de taxa e R$ 192 de ingresso do Parque — R$ 712,50 por pessoa "
+                 "R$ 520,50 de taxa e R$ 196,50 de ingresso do Parque — R$ 717,00 por pessoa "
                  "só para estar na ilha."),
     "busca": ("fernando de noronha noronha pernambuco pe brasil tpa taxa de preservacao "
               "ambiental parque nacional marinho icmbio baia do sancho baia dos porcos "
@@ -134,19 +135,18 @@ NORONHA = {
             "grupo": "g1",
             "nome": "Ingresso do Parque Nacional Marinho",
             "tag": "Ingresso",
-            "preco_val": "R$ 192",
-            "preco_nota": "brasileiro, vale 10 dias; R$ 196,50 a partir de 1º/nov",
+            "preco_val": "R$ 196,50",
+            "preco_nota": "brasileiro, vale 10 dias; era R$ 192 até 31/out/2026",
             "campos": [
                 ("Valor e validade",
                  "Fonte: <b>ICMBio</b>, página de visitação do Parque "
-                 "(parnanoronha.com.br/visitante), consultada em 29/out/2026, conforme a "
-                 "Portaria ICMBio nº 4.423, de 14/10/2025.<br>"
-                 "<b>Público geral: R$ 384,00. Brasileiro: R$ 192,00</b>, 50% de desconto. "
+                 "(parnanoronha.com.br/visitante), relida em 5/dez/2026, conforme a "
+                 "Portaria ICMBio nº 4.932, de 15/10/2026.<br>"
+                 "<b>Público geral: R$ 393,00. Brasileiro: R$ 196,50</b>, 50% de desconto. "
                  "<b>Vale 10 dias.</b><br>"
-                 + FLAG % "Muda em 1º de novembro" +
-                 "<b>a imprensa, citando o ICMBio, dá R$ 196,50 para brasileiro e R$ 393 "
-                 "para estrangeiro a partir de 1º/11/2026</b> (Brasilturis, 27/out/2026). "
-                 "Em 29 de outubro a página oficial ainda dizia R$ 192."),
+                 "<b>O valor subiu em 1º de novembro de 2026.</b> Até 31 de outubro eram "
+                 "R$ 192 para brasileiro e R$ 384 para o público geral, e muito guia "
+                 "ainda traz esses números."),
                 ("Quem não paga",
                  "<b>Menor de 12 anos e brasileiro acima de 60</b>, com documento. Também "
                  "morador regularizado da ilha e parentes de 1º grau."),
@@ -155,7 +155,7 @@ NORONHA = {
                  "das Caracas, Forte do Sueste, Caieira, as trilhas agendadas e os pontos "
                  "de mergulho. O Parque é 70% do arquipélago.<br>"
                  "Compra online, com QR Code, ou na bilheteria do <b>Centro de Visitantes, "
-                 "no Boldró, das 8h às 19h</b>."),
+                 "no Boldró, das 8h às 21h</b>."),
                 ("Onde fica",
                  mapa("Centro de Visitantes ICMBio, Boldró, Fernando de Noronha, PE")),
             ],
@@ -172,7 +172,7 @@ NORONHA = {
             "nome": "Baía do Sancho, dos Golfinhos e dos Porcos",
             "tag": "Praia do Parque",
             "preco_val": "incluído",
-            "preco_nota": "pago com o ingresso do Parque (R$ 192, vale 10 dias); a escada do Sancho tem horário de descer e de subir",
+            "preco_nota": "pago com o ingresso do Parque (R$ 196,50, vale 10 dias); a escada do Sancho tem horário de descer e de subir",
             "campos": [
                 ("A escada de horário marcado",
                  "Fonte: <b>ICMBio</b>, página de atrativos do Parque, consultada em "
@@ -204,7 +204,7 @@ NORONHA = {
             "nome": "Praia do Leão e Ponta das Caracas",
             "tag": "Praia do Parque",
             "preco_val": "incluído",
-            "preco_nota": "pago com o ingresso do Parque (R$ 192, vale 10 dias); desova de tartaruga de dezembro a maio; correntes fortes",
+            "preco_nota": "pago com o ingresso do Parque (R$ 196,50, vale 10 dias); desova de tartaruga de dezembro a maio; correntes fortes",
             "campos": [
                 ("O Leão",
                  "Fonte: ICMBio, página de atrativos, consultada em 29/out/2026.<br>"
@@ -229,7 +229,7 @@ NORONHA = {
             "nome": "Baía do Sueste",
             "tag": "Praia do Parque",
             "preco_val": "incluído",
-            "preco_nota": "pago com o ingresso do Parque (R$ 192, vale 10 dias); o banho está proibido",
+            "preco_nota": "pago com o ingresso do Parque (R$ 196,50, vale 10 dias); o banho está proibido",
             "campos": [
                 ("Só para olhar",
                  "Fonte: ICMBio, página de atrativos, consultada em 29/out/2026.<br>"
@@ -251,7 +251,7 @@ NORONHA = {
             "nome": "As trilhas de piscina natural",
             "tag": "Trilha agendada",
             "preco_val": "incluído",
-            "preco_nota": "pago com o ingresso do Parque (R$ 192, vale 10 dias); agendamento e maré baixa; 4 delas exigem condutor pago",
+            "preco_nota": "pago com o ingresso do Parque (R$ 196,50, vale 10 dias); agendamento e maré baixa; 4 delas exigem condutor pago",
             "campos": [
                 ("Por que agendar",
                  "Fonte: ICMBio, páginas de visitação e de atrativos, consultadas em "

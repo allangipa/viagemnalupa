@@ -1,0 +1,49 @@
+REAPURACAO DE CINCO INGRESSOS COM DADO VENCIDO - 5/dez/2026
+Todas as paginas lidas no navegador, sem login e sem compra.
+(Noronha tem arquivo proprio: _build/fernando-de-noronha/fontes/parnamar-visitante-20261205.txt)
+
+1. PARQUE DAS AVES (Foz do Iguacu)
+https://www.parquedasaves.com.br/planeje-sua-visita/valores/
+- INGRESSO INTEGRAL, brasileiros e estrangeiros: R$120,00 por pessoa
+- MEIA-ENTRADA: R$60,00 por pessoa
+- INGRESSO CRIANCAS, ate 8 anos: GRATIS, com o responsavel
+- INGRESSO COMUNIDADE: R$ 15,00, so na bilheteria, moradores das cidades vizinhas ao Parque Nacional
+- "Preços válidos até 30/06/2027."
+- ARMARIO R$35,00 por ficha; ESTACIONAMENTO R$60,00 pela diaria, das 8h as 18h30
+- locacao de carrinho: o texto lido foi cortado antes do valor; nao relido
+- antes (29/out/2026): integral R$ 110, meia R$ 55, armario R$ 30, "validos ate 30/11/2026"
+- horario (8h30-16h30): nao relido
+
+2. LA PEDRERA (Barcelona)
+https://www.lapedrera.com/en/tickets/
+- La Pedrera Essential: From EUR 29; 9:00 am - 5:30 pm; videoguide in 11 languages;
+  "10% discount in December"; children (0-11) free. Sem a marca "Until 01/11/26" de outubro.
+- Night Experience: From EUR 39.50; "Sessions from 19:00 pm to 20:20 pm"; guiada, show, cava
+- Sunrise: From EUR 39.50; 8:00 am - 9:00 am; guiada, antes da abertura; "10% discount in December only"
+- Art Season: From EUR 35; com a exposicao temporaria
+- Premium: From EUR 120; maximo 6 pessoas; 3:30 pm
+- Sunset: From EUR 25; 5:30 pm - 8:30 pm; marcada "From 26/02/2027"
+- Open Date: From EUR 45
+- Combinados: + Sant Pau EUR 42; + Palau de la Musica EUR 42; + Dali Theatre-Museum EUR 44,50
+
+3. NATAL LUZ (Gramado)
+https://natalluzdegramado.com.br/
+- Nativitaten (Serra Park): a partir de R$ 180; inteira R$ 360
+- O Grande Desfile de Natal (Expogramado): a partir de R$ 210; inteira R$ 420
+- O Brilho do Natal e Natal Luz In Concert (Palacio dos Festivais): a partir de R$ 60; inteira R$ 120
+- "10% de desconto para clientes Bradesco. Válido em Cartões de Crédito Bradesco, Digio, Next e
+  Bradescard, durante todo o período de venda. Vale para ingressos do tipo Inteira, até 4 por cliente."
+- "do dia 22 de outubro ao dia 17 de janeiro"
+- nenhuma mencao a lote de 5% (o de outubro acabava em 21/out)
+
+4. TEATRO COLON (Buenos Aires)
+https://teatrocolon.org.ar/visitas-guiadas/
+- Tarifas: General $37.000; Residentes argentinos (con DNI) $18.000; Jubilados residentes y
+  universitarios residentes $8.000 (so na boleteria); Menores de 7 anos sin cargo
+- Lunes a domingos de 10 a 16.45; salidas cada 15 minutos; 50 minutos; cupo 40 personas
+- Ingles 11:00, 12.00, 13.00 e 15.00; Portugues 11.45 e 16.00
+- Excepto 1o de mayo, 24, 25 e 31 de diciembre e 1o de enero
+- antes (8/9/2026): General $34.000; residentes $17.000; jubilados $7.000
+- A FICHA DE BUENOS AIRES NAO FOI RECALCULADA: ela e feita a mao, toda em dolar pelo cambio de
+  8/9/2026 (US$ 1 = ARS 1.530). A linha do Colon segue somando ARS 34.000 e diz o valor novo na
+  observacao. Reapurar Buenos Aires inteira e tarefa separada.

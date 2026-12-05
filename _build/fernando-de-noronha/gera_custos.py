@@ -17,9 +17,8 @@ progressiva e nao e por noite: o ficha.js nao sabe recalcular, e a linha diz
 para conferir a tabela quem muda as datas. 5 e nao 4 porque a pagina nao diz
 se chegada e partida contam; usamos o maior.
 
-O ingresso do Parque entra pelo valor da pagina oficial em 29/10/2026,
-R$ 192; a linha diz que muda para R$ 196,50 em 1/11/2026, segundo a
-imprensa citando o ICMBio.
+O ingresso do Parque entra pelo valor da pagina oficial relida em 5/12/2026,
+R$ 196,50 (era R$ 192 ate 31/10/2026).
 
 Uso
 ---
@@ -45,7 +44,7 @@ FICHAS = {
     "fernando-de-noronha": {
         "nome": "Fernando de Noronha", "dias": 5, "moeda": "R$", "dec": 2,
         "titulo": "Quanto custa 5 dias em Fernando de Noronha em 2026",
-        "descricao": ("O custo de 5 dias em Fernando de Noronha, por pessoa: R$ 712,50 só "
+        "descricao": ("O custo de 5 dias em Fernando de Noronha, por pessoa: R$ 717,00 só "
                       "de taxa ambiental e ingresso do Parque, antes de qualquer passeio — "
                       "sem a hospedagem, porque não há diária oficial publicada."),
         "abertura": ("A conta do que foi apurado, por pessoa, com as tarifas conferidas "
@@ -75,14 +74,13 @@ FICHAS = {
              "chegada e o da partida contam; <b>usamos 5 dias para 4 noites, o "
              "maior</b>.<br>"
              "<b>Dia excedente não agendado é cobrado em dobro.</b>"),
-            ("ingresso", 192.00, "Ingresso do Parque Nacional Marinho", "R$ 192,00",
-             "Fonte: <b>ICMBio</b> (parnanoronha.com.br/visitante), consultada em "
-             "29/out/2026, Portaria 4.423/2025: R$ 192 para brasileiro, R$ 384 para o "
+            ("ingresso", 196.50, "Ingresso do Parque Nacional Marinho", "R$ 196,50",
+             "Fonte: <b>ICMBio</b> (parnanoronha.com.br/visitante), relida em "
+             "5/dez/2026, Portaria 4.932/2026: R$ 196,50 para brasileiro, R$ 393 para o "
              "público geral, <b>válido por 10 dias</b>. Menor de 12 e brasileiro acima de "
              "60 não pagam.<br>"
-             "<span class=\"flag\">Muda em 1º de novembro</span> R$ 196,50 para "
-             "brasileiro a partir de 1º/11/2026, segundo a imprensa citando o ICMBio "
-             "(Brasilturis, 27/out/2026)."),
+             "<b>Subiu em 1º de novembro de 2026</b>: até 31 de outubro eram R$ 192 e "
+             "R$ 384."),
             ("ingresso", 0.00, "Sancho, Golfinhos, Porcos, Leão e Sueste", "incluído no ingresso do Parque",
              "Fonte: ICMBio, página de atrativos, consultada em 29/out/2026. Já pagos "
              "pelo ingresso do Parque. <b>A escada do Sancho tem horário de descer e de "
@@ -115,7 +113,7 @@ FICHAS = {
             "de 2026. <b>Sem a hospedagem</b>, que não tem diária oficial publicada, e "
             "<b>sem barco, condutor e ônibus</b>, que não têm preço em fonte "
             "oficial.<br>"
-            "<b>O total é quase só taxa, e isso é o achado:</b> R$ 520,50 de TPA e R$ 192 "
+            "<b>O total é quase só taxa, e isso é o achado:</b> R$ 520,50 de TPA e R$ 196,50 "
             "de Parque, antes de qualquer passeio.<br>"
             "<b>O que mais muda a conta é quantos dias você fica.</b> Até o 10º dia, cada "
             "dia a mais de TPA custa menos; o 11º custa R$ 126,95, mais que o primeiro."),
@@ -127,8 +125,8 @@ FICHAS = {
             "Cada linha traz a fonte e a data no próprio campo. A TPA vem da tabela "
             "oficial da Administração do Distrito Estadual de Fernando de Noronha; o "
             "ingresso, as regras de cada praia e as trilhas, das páginas do ICMBio do "
-            "Parque Nacional Marinho. O reajuste de 1º de novembro vem da imprensa, "
-            "citando o ICMBio. <b>Nenhum valor veio de agregador de viagem.</b> As "
+            "Parque Nacional Marinho, relidas em 5 de dezembro de 2026 para o ingresso. "
+            "<b>Nenhum valor veio de agregador de viagem.</b> As "
             "páginas lidas estão guardadas com data."),
     },
 }

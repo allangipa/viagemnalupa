@@ -19,7 +19,7 @@ fecha num dia fixo -, e sim o relogio e a mare:
 POR QUE ESTA ORDEM
 ------------------
     dia 1  chegada: TPA paga, ingresso e agendamento no Centro de
-           Visitantes (8h-19h), praias de acesso livre
+           Visitantes (8h-21h), praias de acesso livre
     dia 2  Golfinhos as 6h30, Sancho as 8h, Baia dos Porcos pela Cacimba
     dia 3  Atalaia no horario da mare; Leao e Caracas a tarde
     dia 4  Sueste (9h-16h) e o barco, de empresa autorizada
@@ -72,10 +72,10 @@ ROTEIROS = {
              "<p>As piscinas naturais — Atalaia, Capim-Açu, Abreu, Pontinha–Caieira, "
              "Morro São José — têm <b>vagas por dia</b> e horário pela <b>maré baixa</b>. "
              "<b>Sem o número do ingresso, não se agenda.</b></p>"
-             "<p>O ingresso (R$ 192, vale 10 dias) se compra online ou no <b>Centro de "
-             "Visitantes do Boldró, das 8h às 19h</b>, onde também se agenda.</p>"
-             "<p><b>A partir de 1º de novembro de 2026, R$ 196,50</b>, segundo a imprensa "
-             "citando o ICMBio.</p>"),
+             "<p>O ingresso (R$ 196,50, vale 10 dias) se compra online ou no <b>Centro de "
+             "Visitantes do Boldró, das 8h às 21h</b>, onde também se agenda.</p>"
+             "<p><b>O valor subiu em 1º de novembro de 2026</b>: até 31 de outubro eram "
+             "R$ 192 (página do ICMBio relida em 5/dez/2026).</p>"),
             ("a", "A escada do Sancho tem horário de descer e de subir",
              "<p>Das 8h às 8h50 a escada é livre. Depois alterna: <b>descida às 9h, "
              "11h30, 13h30 e 15h30; subida às 10h30, 12h30 e 14h30</b>, em janelas de "
@@ -96,14 +96,14 @@ ROTEIROS = {
             ("Dia 1 — a chegada, o ingresso e as praias livres",
              "<b>A TPA</b> se paga pela internet antes do embarque ou no desembarque; "
              "cinco dias, <b>R$ 520,50</b>. Com a bagagem deixada, vá ao <b>Centro de "
-             "Visitantes do ICMBio, no Boldró</b> (8h às 19h): compre o ingresso do "
-             "Parque, <b>R$ 192</b>, e <b>agende a Atalaia</b> para o horário de maré "
+             "Visitantes do ICMBio, no Boldró</b> (8h às 21h): compre o ingresso do "
+             "Parque, <b>R$ 196,50</b>, e <b>agende a Atalaia</b> para o horário de maré "
              "baixa que houver. O resto do dia é nas praias que não pedem ingresso: "
              "<b>Cacimba do Padre, Conceição, Boldró</b> — da lista oficial de acesso "
              "livre.",
              ["TPA · R$ 520,50 · 5 dias",
-              "Ingresso do Parque · R$ 192 · 10 dias",
-              "Centro de Visitantes · 8h–19h",
+              "Ingresso do Parque · R$ 196,50 · 10 dias",
+              "Centro de Visitantes · 8h–21h",
               "Agende a Atalaia",
               "Praias da APA · grátis"]),
 

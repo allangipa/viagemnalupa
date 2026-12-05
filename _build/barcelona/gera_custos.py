@@ -129,10 +129,10 @@ FICHAS = {
              "tabela não está publicada</b>. Menor de 12 anos não paga; estudante e de 13 "
              "a 17 anos, € 6 a menos; maior de 65, € 3 a menos."),
             ("ingresso", 29.00, "La Pedrera, visita Essential", "desde € 29,00",
-             "Fonte: página de ingressos do site oficial (lapedrera.com), consultada em "
-             "18/out/2026. <b>“From € 29”, válida até 1º de novembro de 2026</b> "
-             "(<i>“Until 01/11/26”</i>).<br>"
-             "Sunset, depois das 17h30: desde € 25. Menor de 12 anos não paga. "
+             "Fonte: página de ingressos do site oficial (lapedrera.com), relida em "
+             "5/dez/2026. <b>“From € 29”</b>, com 10% de desconto anunciado para "
+             "dezembro; a marca “Until 01/11/26”, de outubro, saiu da página.<br>"
+             "A Sunset, desde € 25, só volta em 26/2/2027. Menor de 12 anos não paga. "
              "<b>Não há preço de estudante nem de maior de 65 publicado.</b> Combinada "
              "com Sant Pau ou com o Palau: € 42, abaixo das duas separadas."),
             ("ingresso", 12.00, "Museu Picasso", "€ 12,00",

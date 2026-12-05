@@ -113,9 +113,9 @@ ROTEIROS = {
         ],
         "dias_lista": [
             ("Sexta — o lado brasileiro: Parque das Aves, Cataratas e Macuco",
-             "<b>Parque das Aves às 8h30</b>, quando abre: <b>R$ 110</b> a inteira, "
-             "<b>R$ 55</b> a meia, até 8 anos não paga — e a página avisa que o preço "
-             "vale até 30 de novembro. Fica na Avenida das Cataratas, perto da entrada do "
+             "<b>Parque das Aves às 8h30</b>, quando abre: <b>R$ 120</b> a inteira, "
+             "<b>R$ 60</b> a meia, até 8 anos não paga — e a página avisa que o preço "
+             "vale até 30 de junho de 2027. Fica na Avenida das Cataratas, perto da entrada do "
              "Parque Nacional. Depois, o <b>Parque Nacional do Iguaçu</b>: <b>R$ 121</b> "
              "para brasileiro e cidadão do Mercosul, <b>sem meia-entrada</b>. Nos dias "
              "úteis a página dá 9h às 16h. Dentro do parque, o <b>Macuco Safari</b> — "
@@ -123,7 +123,7 @@ ROTEIROS = {
              "<b>não inclui a entrada do parque</b>. É a linha mais cara da viagem, e as "
              "Cataratas se veem inteiras sem ela. O ônibus urbano, <b>R$ 5</b>, vai do "
              "centro até a portaria.",
-             ["Parque das Aves · R$ 110 · 8h30–16h30",
+             ["Parque das Aves · R$ 120 · 8h30–16h30",
               "Parque Nacional · R$ 121 · sem meia",
               "Macuco Safari · R$ 384 · entrada à parte",
               "Ônibus urbano · R$ 5",

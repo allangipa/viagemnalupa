@@ -110,8 +110,8 @@ FICHAS = {
              "R$ 109. <b>Fecha às quartas.</b>"),
             ("ingresso", 420.00, "Natal Luz: O Grande Desfile de Natal", "R$ 420,00",
              "Fonte: site oficial do 41º Natal Luz (natalluzdegramado.com.br), consultado "
-             "em 18/out/2026. <b>Inteira R$ 420</b>; meia a partir de R$ 210. No lote "
-             "atual, que acaba em 21 de outubro, R$ 399.<br>"
+             "em 18/out/2026 e relido em 5/dez/2026. <b>Inteira R$ 420</b>; meia a "
+             "partir de R$ 210. O lote com 5% de desconto acabou em 21 de outubro.<br>"
              "<b>Só existe de 22/out/2026 a 17/jan/2027, e não todas as noites.</b> Quem "
              "vai fora da temporada desmarca. O Nativitaten custa R$ 360; os shows do "
              "Palácio dos Festivais, R$ 120 cada. <b>Cinco atrações do Natal Luz são "

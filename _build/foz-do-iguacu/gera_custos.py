@@ -101,10 +101,11 @@ FICHAS = {
              "<b>Não inclui a entrada do Parque Nacional</b>, que é a linha de cima. "
              "R$ 192,00 de 7 a 11 anos, brasileiro acima de 60, estudante e morador da "
              "região. <b>É a linha mais cara da ficha:</b> quem não vai, desmarca."),
-            ("ingresso", 110.00, "Parque das Aves", "R$ 110,00",
-             "Fonte: página de valores do site oficial (parquedasaves.com.br), consultada "
-             "em 29/out/2026. Meia: R$ 55,00. Até 8 anos não paga.<br>"
-             "<b>A página avisa: “Preços válidos até 30/11/2026.”</b> Estacionamento "
+            ("ingresso", 120.00, "Parque das Aves", "R$ 120,00",
+             "Fonte: página de valores do site oficial (parquedasaves.com.br), relida "
+             "em 5/dez/2026. Meia: R$ 60,00. Até 8 anos não paga. Em 29/out/2026 a "
+             "inteira era R$ 110,00.<br>"
+             "<b>A página avisa: “Preços válidos até 30/06/2027.”</b> Estacionamento "
              "R$ 60,00 a diária, fora desta linha."),
             ("ingresso", 63.00, "Itaipu Panorâmica", "R$ 63,00",
              "Fonte: site oficial do Turismo Itaipu (turismoitaipu.com.br), consultado em "
