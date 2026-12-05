@@ -1,0 +1,23 @@
+SNOWLAND: CALENDARIO E PRECO POR TEMPORADA - releitura de 5/dez/2026
+
+FONTE: loja oficial, https://ingressos.snowland.com.br/ (lida no navegador, sem comprar)
+
+CALENDARIO DE COMPRA (legenda: alta, baixa, media, super, parque fechado)
+- dezembro de 2026: 1 a 5 sem disponibilidade (passado/dia da consulta); 6 a 23 ALTA;
+  24 a 31 SUPER. Nenhum dia "Parque Fechado".
+- janeiro de 2027: 1 a 15 ALTA; 16 a 31 MEDIA; quartas 20 e 27 "Parque Fechado".
+- aviso na loja: "Nos dias 25/12 e 01/01/2027 o Parque vai abrir as 12h."
+
+PRECO "A PARTIR DE", POR DATA (pagina /produtos?date=AAAA-MM-DD)
+  data                 temporada   ingresso    morador    combo Snowland + Acquamotion
+  09/12/2026 (quarta)  alta        R$ 164,50   R$ 98,70   R$ 265,00
+  24/12/2026 (quinta)  super       R$ 184,50   R$ 110,70  R$ 283,00
+  06/01/2027 (quarta)  alta        R$ 164,50   R$ 98,70   R$ 265,00
+  18/01/2027 (segunda) media       R$ 144,50   R$ 86,70   R$ 238,00
+
+MEIA-ENTRADA: nas quatro datas a lista mostrava "a partir de" igual ao do ingresso inteiro na
+categoria MEIA-ENTRADA; nao abrimos o produto. O valor de R$ 86,70 (media temporada) e da leitura
+de 18/out/2026. No site, dizemos isso.
+
+NAO RELIDO: a pagina institucional que diz "todos os dias, 10h as 17h" (lida em 18/out/2026).
+BAIXA TEMPORADA: nenhuma data de baixa apareceu em dezembro/janeiro; nao lida.

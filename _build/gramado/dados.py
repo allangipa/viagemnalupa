@@ -183,30 +183,41 @@ GRAMADO = {
             "nome": "Snowland",
             "tag": "Parque de neve",
             "preco_val": "desde R$ 144,50",
-            "preco_nota": "preço muda com a data; quarta fecha em outubro",
+            "preco_nota": "média temporada; alta R$ 164,50; super R$ 184,50",
             "campos": [
                 ("Valor da entrada, e por que muda",
                  "Fonte: loja oficial de ingressos (ingressos.snowland.com.br), consultada "
-                 "em 18/out/2026, para a data de <b>22 de outubro de 2026, quinta-feira</b>, "
-                 "marcada como <b>média temporada</b>.<br>"
-                 "<b>Ingresso: a partir de R$ 144,50</b>, com o kit de roupas (botas, "
-                 "calça, jaqueta e luvas) e as atrações da área de neve (−5 °C), do "
-                 "vilarejo alpino com patinação (15 °C) e da área climatizada.<br>"
-                 "<b>Meia-entrada: a partir de R$ 86,70</b>, com documento original na "
-                 "bilheteria — <i>“Não serão aceitos comprovantes de matrícula ou "
-                 "pagamento.”</i><br>"
-                 "<b>Morador: R$ 86,70</b>, para quinze municípios da serra, com "
-                 "comprovante de residência.<br>"
+                 "em 18/out/2026 e de novo em 5/dez/2026.<br>"
+                 "<b>O preço é por data, em quatro temporadas, e lemos três.</b><br>"
+                 "<b>Média temporada: a partir de R$ 144,50</b> (lido para 22/out/2026 e "
+                 "para 18/jan/2027).<br>"
+                 "<b>Alta temporada: a partir de R$ 164,50</b> (lido para 9/dez/2026 e "
+                 "6/jan/2027). No calendário, é alta de 6 a 23 de dezembro de 2026 e de "
+                 "1º a 15 de janeiro de 2027.<br>"
+                 "<b>Super temporada: a partir de R$ 184,50</b> (lido para 24/dez/2026). "
+                 "No calendário, é super de 24 a 31 de dezembro de 2026.<br>"
+                 "O ingresso inclui o kit de roupas (botas, calça, jaqueta e luvas) e as "
+                 "atrações da área de neve (−5 °C), do vilarejo alpino com patinação "
+                 "(15 °C) e da área climatizada. A baixa temporada não lemos.<br>"
+                 "<b>Morador: R$ 86,70 na média, R$ 98,70 na alta e R$ 110,70 na "
+                 "super</b>, para quinze municípios da serra, com comprovante de "
+                 "residência.<br>"
+                 "<b>Meia-entrada: a partir de R$ 86,70 na média temporada</b>, lido em "
+                 "18/out/2026, com documento original na bilheteria — <i>“Não serão "
+                 "aceitos comprovantes de matrícula ou pagamento.”</i> Em 5/dez/2026 a "
+                 "lista da loja não separava o valor da meia nas outras temporadas.<br>"
                  "<b>Menor de 4 anos não paga.</b> Aniversariante ganha cortesia no dia.<br>"
-                 "<b>O preço é por data, em quatro temporadas</b> — baixa, média, alta e "
-                 "super — e só lemos a média. <b>R$ 144,50 é piso.</b> E o site avisa: "
-                 "<i>“O valor do ingresso na bilheteria não possui desconto de compra "
-                 "antecipada.”</i>"),
+                 "<b>R$ 144,50 é piso.</b> E o site avisa: <i>“O valor do ingresso na "
+                 "bilheteria não possui desconto de compra antecipada.”</i>"),
                 ("Dias e horários",
-                 "<b>Todos os dias, 10h às 17h</b>, diz a página.<br>"
-                 "<b>Mas o calendário de compra de outubro de 2026 marca todas as quartas "
-                 "— 7, 14, 21 e 28 — como “Parque Fechado”.</b> Confira o dia no "
-                 "calendário antes de montar a viagem."),
+                 "<b>Todos os dias, 10h às 17h</b>, dizia a página em 18/out/2026.<br>"
+                 "<b>O calendário de compra é que manda, e a quarta-feira é o dia que "
+                 "fecha fora da alta.</b> Em outubro de 2026, todas as quartas apareciam "
+                 "como “Parque Fechado”. Lido em 5/dez/2026: <b>em dezembro de 2026 não "
+                 "há dia fechado</b>, e <b>em janeiro de 2027 fecham as quartas 20 e "
+                 "27</b>.<br>"
+                 "<b>Nos dias 25/12 e 1º/1 o parque abre às 12h</b>, avisa a loja.<br>"
+                 "Confira o dia no calendário antes de montar a viagem."),
                 ("Onde fica",
                  mapa("Snowland, RS-235, Linha Carazal 9009, Gramado, RS")),
             ],

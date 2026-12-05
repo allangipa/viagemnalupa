@@ -503,7 +503,7 @@ PROSA = {
     ),
     "roma": dict(
         gratis=("Três das linhas não cobram entrada: a Basílica de São Pedro, a "
-                "Fontana di Trevi com a Piazza Navona, e a Piazza di Spagna — onde, no "
+                "Piazza Navona e a Piazza di Spagna — onde, no "
                 "entanto, <b>sentar na escadaria custa € 250 de multa</b>."),
         fonte=("Ministero della Cultura, bilheteria oficial da Galleria Borghese e "
                "basilicasanpietro.va, mais a indexação dos domínios oficiais do Parco "

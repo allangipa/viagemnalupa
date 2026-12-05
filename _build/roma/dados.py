@@ -349,29 +349,44 @@ ROMA = {
             "grupo": "g3",
             "nome": "Fontana di Trevi",
             "tag": "Fonte",
-            "preco_val": "Grátis",
-            "preco_nota": "ver e jogar a moeda",
+            "preco_val": "€ 2",
+            "preco_nota": "para chegar à beira da fonte; da praça, grátis",
             "campos": [
                 ("Valor da entrada",
-                 "<b>Não se paga para ver.</b> É via pública, sem portão e sem "
-                 "bilheteria.<br>"
-                 "<b>O que existe é regra de circulação</b>, porque o lugar é pequeno e a "
-                 "multidão é permanente. "
-                 + FLAG % "Regras de acesso não apuradas em fonte oficial" +
-                 "houve, nos últimos anos, restrições de fluxo e propostas de acesso "
-                 "controlado durante e depois do restauro, e <b>não confirmamos qual "
-                 "regime está em vigor hoje</b> em fonte municipal — o site do Comune di "
-                 "Roma recusou conexão nesta apuração.<br>"
+                 "Fonte: Roma Capitale, notícia “Biglietto d'ingresso per visitare la "
+                 "Fontana di Trevi”, de 28/jan/2026 (comune.roma.it), consultada em "
+                 "5/dez/2026.<br>"
+                 "<b>€ 2 para turista e não residente, desde 2 de fevereiro de 2026</b>, "
+                 "para entrar no perímetro interno — a beira da fonte, de onde se joga a "
+                 "moeda. <b>A cobrança vale também no primeiro domingo do mês.</b><br>"
+                 "<b>O bilhete é do perímetro interno, não da praça.</b> A notícia não fala "
+                 "em cobrança para ver a fonte da praça, e diz que, depois do fechamento "
+                 "das 22h, ela fica visível de graça para todos.<br>"
+                 "<b>Não paga:</b> morador de Roma e da Cidade Metropolitana, com "
+                 "documento; menor de 6 anos; pessoa com deficiência e um acompanhante; "
+                 "guia de turismo.<br>"
+                 "<b>Onde comprar:</b> online em fontanaditrevi.roma.it; nos museus "
+                 "cívicos, nos Tourist Info Points e em pontos conveniados, em dinheiro ou "
+                 "cartão; e na entrada da fonte, <b>só com cartão</b>. O bilhete comprado "
+                 "antes é aberto, sem data nem hora, e não tem reembolso nem troca.<br>"
+                 + FLAG % "Site de venda fora do ar" +
+                 "o fontanaditrevi.roma.it respondeu “sito in manutenzione” em "
+                 "5/dez/2026, e não confirmamos ali se preço e horário mudaram desde a "
+                 "notícia de janeiro.<br>"
                  "<b>Entrar na água é proibido e multado</b>, e isso é constante ao longo "
                  "dos anos. As moedas arrecadadas são recolhidas e destinadas a caridade "
                  "pela prefeitura."),
-                ("Dias em que não funciona",
-                 "<b>Não fecha.</b> É rua.<br>"
+                ("Dias e horários",
+                 "Mesma fonte.<br>"
+                 "<b>Acesso pago à beira da fonte: segunda e sexta, das 11h30 às 22h; nos "
+                 "outros dias, das 9h às 22h.</b> Última entrada às 21h. A prefeitura "
+                 "avisa que o horário pode mudar por manutenção ou evento.<br>"
+                 "<b>A praça não fecha.</b> É rua.<br>"
                  "<b>A hora muda tudo:</b> de manhã cedo, antes das 8h, a praça é outra "
                  "coisa. Entre o meio-dia e a noite, é a mais cheia de Roma."),
                 ("Pontos de referência",
                  "A caminhada curta do <b>Panteão</b> e da <b>Piazza di Spagna</b> — os "
-                 "três formam o circuito a pé do centro, e só o Panteão cobra.<br>"
+                 "três formam o circuito a pé do centro: o Panteão cobra € 7 e a beira da Trevi, € 2.<br>"
                  + mapa("Fontana di Trevi, Piazza di Trevi, Roma")),
             ],
         },

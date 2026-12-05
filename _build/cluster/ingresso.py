@@ -52,6 +52,8 @@ PAGINAS = [
     # Segunda leva (05/12/2026), pelas atracoes que o autocompletar sugere.
     ("barcelona", "park-guell", "park-guell", "Park Güell", "do Park Güell", "Barcelona", "em Barcelona", "de Barcelona"),
     ("roma", "panteao", "panteao", "Panteão", "do Panteão", "Roma", "em Roma", "de Roma"),
+    ("roma", "fontana-di-trevi", "fontana-di-trevi", "Fontana di Trevi", "da Fontana di Trevi",
+     "Roma", "em Roma", "de Roma"),
     ("roma", "museus-vaticanos", "museus-vaticanos", "Museus Vaticanos", "dos Museus Vaticanos",
      "Roma", "em Roma", "de Roma"),
     ("sevilha", "catedral-giralda", "catedral-e-giralda", "Catedral e Giralda", "da Catedral de Sevilha e da Giralda",

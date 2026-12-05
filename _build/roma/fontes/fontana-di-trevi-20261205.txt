@@ -1,0 +1,35 @@
+FONTANA DI TREVI: BILHETE DE ACESSO - apuracao de 5/dez/2026
+
+FONTE OFICIAL (lida inteira, no navegador)
+Roma Capitale, "Biglietto d'ingresso per visitare la Fontana di Trevi", 28 gennaio 2026
+https://www.comune.roma.it/web/it/notizia/biglietto-dingresso-fontana-di-trevi.page
+
+O que a pagina diz:
+- a partir de 2 de fevereiro de 2026, bilhete pago para "turisti e non residenti", 2 EUR,
+  "tariffazione in vigore anche la prima domenica del mese", para acessar o "perimetro interno
+  del monumento".
+- ORARI: segunda e sexta, 11:30 as 22 (ultimo ingresso 21h); demais dias, 9 as 22 (ultimo
+  ingresso 21h). "In alcuni giorni l'orario di ingresso puo variare per operazioni di
+  manutenzione e/o per eventi eccezionali."
+- gratuito: residentes em Roma ou na Citta Metropolitana (carta d'identita); menores de 6 anos;
+  pessoas com deficiencia e um acompanhante; guias de turismo (tesserino).
+- "dopo la chiusura giornaliera fissata alle ore 22, la fontana restera visibile gratuitamente
+  a tutti."
+- COMO COMPRAR: online em www.fontanaditrevi.roma.it; nos Musei Civici, Tourist Info Point e
+  pontos conveniados, em dinheiro ou cartao; na entrada da fonte, so com cartao. Bilhetes
+  pre-comprados sao "open, senza data e orario", nao reembolsaveis nem modificaveis.
+- contexto: experimentacao de dez/2024 a dez/2025, mais de 10 milhoes de visitantes.
+
+O QUE NAO FOI CONFIRMADO
+- www.fontanaditrevi.roma.it respondeu "Sito in manutenzione" (HTTP 502) em 5/dez/2026. Nao
+  confirmamos ali se preco ou horario mudaram depois da noticia de janeiro.
+- A noticia nao diz, com essas palavras, que a praca segue livre durante o horario pago; diz que
+  o bilhete e do perimetro interno. A imprensa italiana (ANSA, Euronews, fev/2026) diz que a
+  praca segue de acesso livre. No site, escrevemos so o que a prefeitura diz.
+
+O QUE MUDOU NO SITE
+- guia de Roma: ponto "Fontana di Trevi" passou de "Gratis" a "EUR 2".
+- ficha: a linha "Fontana di Trevi e Piazza Navona" (gratis) virou duas: Trevi, EUR 2, no total;
+  Piazza Navona, gratis.
+- roteiro: dia 1 deixou de dizer que so o Panteao cobra.
+- pagina nova /destinos/roma/fontana-di-trevi/.

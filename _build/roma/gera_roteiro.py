@@ -102,18 +102,19 @@ ROTEIROS = {
             ("O centro a pé — o dia sem hora marcada",
              "Dia de chegada, de propósito: quase nada aqui tem bilhete, e o que tem não "
              "exige reserva. <b>Panteão, Fontana di Trevi, Piazza Navona e Piazza di "
-             "Spagna formam um circuito de caminhada curta</b>, e <b>só o Panteão "
-             "cobra</b>. Comece por ele: <b>€ 7</b> desde 1º de julho de 2026 — <b>era "
+             "Spagna formam um circuito de caminhada curta</b>, e <b>dois deles "
+             "cobram</b>. Comece pelo Panteão: <b>€ 7</b> desde 1º de julho de 2026 — <b>era "
              "gratuito havia séculos e muito guia ainda escreve “entrada franca”</b>. "
              "Abre das 9h às 19h, <b>mas a bilheteria fecha às 18h e a última entrada é "
              "18h30</b>: três horários diferentes para a mesma tarde. Siga para a "
-             "<b>Fontana di Trevi</b>, que não cobra — <b>entrar na água é proibido e "
-             "multado</b> — e depois para a <b>Piazza Navona</b>, com as três fontes de "
+             "<b>Fontana di Trevi</b>: <b>desde 2 de fevereiro de 2026, chegar à beira da "
+             "fonte custa € 2</b> ao turista, e ver da praça continua de graça; "
+             "<b>entrar na água é proibido e multado</b>. Depois vá para a <b>Piazza Navona</b>, com as três fontes de "
              "Bernini. Feche na <b>Piazza di Spagna</b>, lembrando que <b>sentar na "
              "escadaria custa € 250</b>. Nos cafés dessas praças, o preço no balcão "
              "costuma ser menor que o da mesa, e a diferença deve estar afixada.",
              ["Panteão · € 7 · bilheteria fecha 18h",
-              "Fontana di Trevi · grátis",
+              "Fontana di Trevi · € 2 à beira da fonte",
               "Piazza Navona · grátis",
               "Piazza di Spagna · grátis, mas não sente na escada",
               "Balcão é mais barato que a mesa"]),

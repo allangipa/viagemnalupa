@@ -131,13 +131,17 @@ FICHAS = {
              "segurança, que pode ser longa. <b>A entrada da basílica não é a mesma dos "
              "Museus Vaticanos</b>: são portões diferentes, a uns quinze minutos de "
              "caminhada um do outro. Quem vai para a fila errada perde a hora marcada."),
-            ("ingresso", 0, "Fontana di Trevi e Piazza Navona", "Grátis",
-             "As duas são via pública, sem bilheteria. Entrar na água da Trevi é proibido "
-             "e multado. <span class=\"flag\">Regras de fluxo não apuradas</span> houve "
-             "nos últimos anos restrições e propostas de acesso controlado na Trevi, e "
-             "<b>não confirmamos qual regime vigora hoje</b> — o site do Comune di Roma "
-             "recusou conexão. Nos cafés da Navona, o preço no balcão costuma ser menor "
-             "que na mesa, e a diferença deve estar afixada."),
+            ("ingresso", 2, "Fontana di Trevi, à beira da fonte", "€ 2",
+             "Fonte: Roma Capitale, notícia de 28/jan/2026 (comune.roma.it), consultada "
+             "em 5/dez/2026. <b>€ 2 para turista e não residente, desde 2 de fevereiro "
+             "de 2026</b>, para entrar no perímetro interno, de onde se joga a moeda; "
+             "vale também no primeiro domingo do mês. <b>Ver da praça não entra na "
+             "cobrança.</b> Menor de 6 anos não paga. Segunda e sexta, das 11h30 às 22h; "
+             "nos outros dias, das 9h às 22h. Na entrada, só cartão. Entrar na água é "
+             "proibido e multado."),
+            ("ingresso", 0, "Piazza Navona", "Grátis",
+             "Via pública, sem bilheteria. Nos cafés da praça, o preço no balcão costuma "
+             "ser menor que na mesa, e a diferença deve estar afixada."),
             ("ingresso", 0, "Piazza di Spagna", "Grátis",
              "<b>Estar ali não custa nada — sentar na escadaria custa € 250.</b> O "
              "regulamento de polícia urbana trata a escadaria de Trinità dei Monti como "

@@ -79,8 +79,13 @@ FICHAS = {
              "Fonte: loja oficial (ingressos.snowland.com.br), consultada em 18/out/2026 "
              "para 22/out/2026, quinta, <b>média temporada</b>. Inclui o kit de roupas.<br>"
              "<span class=\"flag\">É piso</span> o preço muda em quatro temporadas e só "
-             "lemos uma. Meia e morador da serra: R$ 86,70. Menor de 4 não paga.<br>"
-             "<b>No calendário de outubro, toda quarta aparece como “Parque Fechado”.</b>"),
+             "lemos três: <b>na alta (6 a 23/dez/2026 e 1º a 15/jan/2027), a partir de "
+             "R$ 164,50; na super (24 a 31/dez/2026), R$ 184,50</b>, lidos em "
+             "5/dez/2026. Meia e morador da serra na média: R$ 86,70. Menor de 4 não "
+             "paga.<br>"
+             "<b>A quarta é o dia que fecha fora da alta:</b> todas as de outubro de "
+             "2026 e as de 20 e 27 de janeiro de 2027; em dezembro de 2026 não há dia "
+             "fechado."),
             ("ingresso", 156.00, "Mini Mundo", "R$ 156,00",
              "Fonte: loja oficial (ingressos.minimundo.com.br), consultada em "
              "18/out/2026. <b>Meia de 3 a 15 anos e acima de 60: R$ 78,00.</b> Todos os "

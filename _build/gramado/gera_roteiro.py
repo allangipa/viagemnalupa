@@ -81,8 +81,9 @@ ROTEIROS = {
              "<p>O <b>Mundo a Vapor</b>, em Canela, diz no próprio site: <b>“fechado nas "
              "quartas-feiras”</b>.</p>"
              "<p>A <b>Snowland</b> diz que abre todos os dias, das 10h às 17h — mas <b>o "
-             "calendário de compra de outubro de 2026 marca as quatro quartas como "
-             "“Parque Fechado”</b>. Confira o dia no calendário antes de contar com "
+             "calendário de compra marca quartas como “Parque Fechado”</b>: as quatro "
+             "de outubro de 2026 e as de 20 e 27 de janeiro de 2027; em dezembro de "
+             "2026 não há dia fechado (lido em 5/dez/2026). Confira o dia no calendário antes de contar com "
              "ele.</p>"
              "<p><b>Se a sua viagem incluir uma quarta</b>, ponha nela o centro a pé, os "
              "lagos e o Mini Mundo, que abre todos os dias.</p>"),
@@ -138,7 +139,8 @@ ROTEIROS = {
             ("Sexta — a Snowland de manhã e o Museu de Cera à tarde",
              "<b>Snowland às 10h</b>, quando abre: <b>a partir de R$ 144,50</b> numa "
              "quinta de média temporada, com o kit de botas, calça, jaqueta e luvas "
-             "incluído — e o preço muda com a data, em quatro temporadas. Meia e "
+             "incluído — e o preço muda com a data, em quatro temporadas: <b>de 6 a 23 de "
+             "dezembro de 2026, alta temporada, parte de R$ 164,50</b>. Meia e "
              "morador da serra: R$ 86,70, com documento original. <b>A bilheteria não "
              "tem o desconto de compra antecipada</b>: compre antes. À tarde, de volta à "
              "Av. das Hortênsias, o <b>Dreamland Museu de Cera</b> a partir de "
