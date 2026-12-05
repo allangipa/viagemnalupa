@@ -163,6 +163,35 @@
     });
   }
 
+  /* O link da Booking leva as datas e as pessoas da calculadora.
+     O HTML traz so a busca pela cidade; aqui entram checkin, checkout,
+     adultos e quartos (dois por quarto, a mesma conta da hospedagem), dentro
+     do parametro url= do link da CJ. O preco continua aparecendo na Booking,
+     nao aqui: este site nao le preco de hotel de ninguem. So vale na pagina
+     com uma ficha; na /calculadora/ nao ha link de parceiro. */
+  var aHotel = document.querySelectorAll(".ficha-calc").length === 1
+    ? document.querySelector('a.parceiro[href*="jdoqocy.com"]') : null;
+  var hotelBase = aHotel ? aHotel.getAttribute("href") : "";
+  var hotelNota = aHotel ? aHotel.querySelector(".p-nota") : null;
+  var hotelNotaBase = hotelNota ? hotelNota.textContent : "";
+  function hoteisNasDatas(pr, p) {
+    if (!aHotel) return;
+    var m = /^([^?]+\?url=)([^&]+)(.*)$/.exec(hotelBase);
+    if (!m || !pr.ok) {
+      aHotel.setAttribute("href", hotelBase);
+      if (hotelNota) hotelNota.textContent = hotelNotaBase;
+      return;
+    }
+    var alvo = decodeURIComponent(m[2]) +
+      "&checkin=" + cIda.value + "&checkout=" + cVolta.value +
+      "&group_adults=" + p + "&no_rooms=" + Math.ceil(p / 2) + "&group_children=0";
+    aHotel.setAttribute("href", m[1] + encodeURIComponent(alvo) + m[3]);
+    if (hotelNota) {
+      hotelNota.textContent = "ver hotéis de " + pr.a.getDate() + "/" + (pr.a.getMonth() + 1) +
+        " a " + pr.b.getDate() + "/" + (pr.b.getMonth() + 1) + " · " + plural(p, "pessoa", "pessoas");
+    }
+  }
+
   function periodo() {
     var a = dt(cIda.value), b = dt(cVolta.value);
     if (!a || !b || isNaN(a) || isNaN(b) || b <= a)
@@ -193,6 +222,7 @@
     var pr = periodo();
     var d = pr.d, noites = pr.noites;
     var p = Math.max(1, Math.min(8, parseInt(cPes.value, 10) || 1));
+    hoteisNasDatas(pr, p);
     /* cHosp é nulo quando a ficha não tem diária apurada: o seletor nem
        chega a existir no HTML. Ler .value dele parava o render() inteiro
        — o total ficava no valor estático do rodapé e o painel, vazio. */
