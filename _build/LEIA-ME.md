@@ -556,3 +556,15 @@ Para pôr uma cidade na série: ela precisa estar no `recortes/taxas.py` e ter a
 ficha; depois, acrescente as preposições em `CIDADES`. Rode `--aplica` e, em seguida, a cadeia
 (`regera_ficha.py <slug-novo> /dev/null`), porque a página sai com `?v=0`. Não está na cadeia:
 rodá-lo de novo desfaz o que a cadeia pôs na página, como nos outros `paginas.py`.
+
+## Páginas de ingresso: `cluster/ingresso.py`
+
+Uma atração por página (`/destinos/granada/alhambra/`, `/destinos/roma/coliseu/`...), criadas em
+05/12/2026 a partir do levantamento de buscas. A página é o ponto do guia publicado — nome, preço,
+foto e cada campo — mais a tabela dos outros pontos da cidade. Não tem texto próprio.
+
+- Para acrescentar uma atração: uma linha em `PAGINAS` (slug, id do ponto no guia, pasta, nome e
+  preposições). Rode `--aplica` e depois a cadeia.
+- A resposta curta e a descrição pulam a frase "Fonte: …" que abre os campos; no campo ela fica.
+- **Regerar um guia apaga a ligação** "Página completa do ingresso…" que este script põe no ponto.
+  Rode-o de novo depois de regerar um guia que esteja em `PAGINAS`.
