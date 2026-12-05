@@ -82,6 +82,8 @@ CIDADES = {
     "aruba":          "Aruba",
     "porto-de-galinhas": "Porto de Galinhas",
     "toquio":         "Tóquio",
+    "natal": "Natal",
+    "cidade-do-cabo": "Cidade do Cabo",
     "lisboa":         "Lisboa",
     "maceio":         "Maceió",
     "madri":          "Madri",

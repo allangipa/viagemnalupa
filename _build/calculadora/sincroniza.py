@@ -478,6 +478,29 @@ PROSA = {
               "passagem</b> e fica fora da soma, como a taxa de hospedagem, que depende da "
               "diária."),
     ),
+    "natal": dict(
+        gratis=("Nenhuma linha é de graça, mas o <b>ônibus urbano não cobra aos domingos</b> "
+                "de quem usa o cartão eletrônico, e o <b>Parque das Dunas</b> custa R$ 1,00. "
+                "No Forte dos Reis Magos, morador de Natal não paga."),
+        fonte=("Nota do Idema para o Parque das Dunas e o Cajueiro de Pirangi e decreto da "
+               "Prefeitura do Natal para o ônibus de domingo. O ingresso do Forte dos Reis "
+               "Magos e a tarifa do ônibus vêm da imprensa. Apuradas em 5 de dezembro de "
+               "2026."),
+        nota=(SEM + "<b>O buggy de Genipabu também está fora</b>: não tem tabela oficial, e "
+              "as agências cobram de R$ 180 por pessoa a R$ 828 por buggy. <b>O ônibus entra "
+              "a R$ 5,20, duas viagens por dia</b>; aos domingos ele é de graça com o cartão "
+              "eletrônico, e a calculadora não desconta."),
+    ),
+    "cidade-do-cabo": dict(
+        gratis=("Nenhuma linha é de graça. No bondinho da Table Mountain, menor de 4 anos "
+                "não paga; em Kirstenbosch, menor de 6."),
+        fonte=("Os sites oficiais do Table Mountain Aerial Cableway, da SANParks (Cape Point "
+               "e Boulders), do Robben Island Museum e da SANBI (Kirstenbosch). Conferidos em "
+               "5 de dezembro de 2026."),
+        nota=(SEM + "<b>Os preços são em rand</b>, pela tarifa de estrangeiro, convertidos "
+              "pela taxa de venda do Banco Central de 23/out/2026. <b>O sul-africano paga "
+              "menos em quatro das cinco linhas</b> — em Cape Point, R 115 contra R 592."),
+    ),
     "roma": dict(
         gratis=("Três das linhas não cobram entrada: a Basílica de São Pedro, a "
                 "Fontana di Trevi com a Piazza Navona, e a Piazza di Spagna — onde, no "

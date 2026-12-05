@@ -97,6 +97,8 @@ BUSCA = {
     "aruba":          "Aruba",
     "porto-de-galinhas": "Porto de Galinhas, Brasil",
     "toquio":         "Tóquio, Japão",
+    "natal": "Natal, Brasil",
+    "cidade-do-cabo": "Cidade do Cabo, África do Sul",
     "lisboa":         "Lisboa, Portugal",
     "maceio":         "Maceió, Brasil",
     "madri":          "Madri, Espanha",

@@ -53,6 +53,8 @@ DESTINOS = {
     "aruba":          ("AUA", "Aruba"),
     "porto-de-galinhas": ("REC", "Recife, para Porto de Galinhas"),
     "toquio":         ("TYO", "Tóquio"),
+    "natal": ("NAT", "Natal"),
+    "cidade-do-cabo": ("CPT", "Cidade do Cabo"),
     "madri":          ("MAD", "Madri"),
     "miami":          ("MIA", "Miami"),
     "paris":          ("PAR", "Paris"),

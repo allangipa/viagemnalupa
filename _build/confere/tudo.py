@@ -42,7 +42,9 @@ EXTENSO = {"um": 1, "dois": 2, "tres": 3, "três": 3, "quatro": 4, "cinco": 5,
            "vinte e sete": 27, "vinte e oito": 28,
            "vinte e nove": 29, "trinta": 30,
            "trinta e um": 31, "trinta e uma": 31,
-           "trinta e dois": 32, "trinta e duas": 32}
+           "trinta e dois": 32, "trinta e duas": 32,
+           "trinta e tres": 33, "trinta e três": 33,
+           "trinta e quatro": 34}
 
 # Tipos que descendem de CreativeWork e portanto aceitam inLanguage.
 # Qualquer outro que a traga esta errado - ver a anotacao no confere_schema.
