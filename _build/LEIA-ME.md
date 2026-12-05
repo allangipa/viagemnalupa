@@ -384,6 +384,11 @@ Palácio da Pena, Lisboa Card.
 - **`cluster/home.py`** monta o bloco "As respostas mais procuradas" na home,
   entre `<!-- cluster:inicio -->` e `<!-- cluster:fim -->`. A lista sai do
   disco: cidade nova com cluster entra sozinha.
+  Desde 05/12/2026 a home mostra só os destaques (lista `DESTAQUES`, escolhida a mão), os atalhos por
+  tema e o link para **`/respostas/`**, o índice completo que o mesmo script gera: uma cidade por
+  `<details>`, com filtro por tema pela âncora (`#ingressos`, `#taxas`, `#metro`, `#outras`). O tema sai
+  do nome da pasta (`TAXAS`, `OUTRAS`, `metro`; o resto é ingresso): pasta nova de taxa ou de assunto
+  geral precisa entrar nessas listas, senão conta como ingresso.
 
 O link "Página completa" no guia vai num `<p class="ponto-mais">` antes de
 `<div class="campos">`, e **não** num `foto-nota`, que o `sem_moldura.py`
