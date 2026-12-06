@@ -224,7 +224,9 @@ def gera(cfg):
         m = None
         slug, pid, pasta, curto, da, cidade, onde, de = cfg
     base = os.path.join(RAIZ, "destinos", slug)
-    guia = le(os.path.join(base, "index.html"))
+    # o layout/respiro.py poe um <span class="pausa"> vazio depois de cada <br>
+    # dos campos do guia; aqui ele sai, para a pagina do ingresso nao o herdar
+    guia = le(os.path.join(base, "index.html")).replace('<span class="pausa"></span>', "")
     molde = os.path.join(base, "quanto-custa", "index.html")
     artigos = ARTIGO.findall(guia)
     art = ""

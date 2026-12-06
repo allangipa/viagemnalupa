@@ -1175,3 +1175,32 @@ footer.rodape a:focus-visible{outline-color:#FFB703}
   .ponto-mais a{border-radius:var(--raio)}
   .rot{font-size:.78rem; padding-top:0}
 }
+
+/* ============================================================
+   Respiro entre as frases dos campos e quadro com palavra — 6/dez/2026
+
+   1. Dentro de cada campo do guia (.val) as frases sao separadas por <br>,
+      e saiam coladas, linha sobre linha. O <br> passa a abrir um intervalo,
+      como entre paragrafos. O navegador nao aceita estilo em <br>, entao
+      o _build/layout/respiro.py poe um <span class="pausa"> vazio depois
+      de cada um; o <br> fica, porque varios geradores leem o campo
+      cortando nele.
+
+   2. Quadro de destaque (.pcel .big) com palavra em vez de numero deixa a
+      letra de maquina. A classe "t" vem do _build/layout/celula_texto.py.
+
+   Apagar este bloco devolve o desenho anterior.
+   ============================================================ */
+.val .pausa{display:block; height:.6rem}
+.pcel .big.t{font-family:"Archivo",system-ui,sans-serif; font-weight:700;
+  font-size:1.3rem; line-height:1.2; letter-spacing:-.005em}
+/* nota de preco comprida (Buenos Aires: "visita guiada, estrangeiro; era
+   ARS 34.000 em setembro") passava 7 px da borda do cartao no celular */
+@media (max-width:44rem){
+  .preco{flex:1 1 100%; min-width:0}
+  .preco-nota{max-width:none}
+}
+/* endereco de site comprido sem espaco nao quebrava de linha e empurrava
+   a pagina para o lado no celular (Barcelona, Castell de Montjuic; aviso
+   do guia de Santiago, 151 px de rolagem lateral) */
+.val, .aviso p, .aviso li{overflow-wrap:anywhere}

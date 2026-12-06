@@ -590,3 +590,10 @@ foto e cada campo — mais a tabela dos outros pontos da cidade. Não tem texto 
   arquivos das pastas `fontes/`. Sem arquivo de fonte novo, a data não anda.
 - **Letra.** O último bloco do `site.css` ("Interface em Archivo") tira a IBM Plex Mono de botões,
   rótulos e notas; ela fica só nos números. Apagar o bloco devolve o desenho anterior.
+
+## Intervalo entre frases dos campos e quadro com palavra (6/dez/2026)
+
+- `layout/respiro.py`: depois de cada `<br>` de um campo do guia (`.val`) põe um `<span class="pausa"></span>` vazio; o CSS dá a ele a altura do intervalo. O navegador não aceita estilo em `<br>`. O `<br>` fica no lugar. O `cluster/ingresso.py` tira o span ao ler o guia, para a página do ingresso não herdar. `--desfaz --aplica` remove todos.
+- `layout/celula_texto.py`: põe a classe `t` no `.pcel .big` que não tem algarismo ("Sítio arqueológico", "Não existe"), e o CSS troca a letra de máquina por Archivo só nesses.
+- Os dois estão na cadeia do `regera_ficha.py`, são idempotentes e não tocam em texto.
+- Cuidado ao testar: rodar `cluster/ingresso.py` ou `cluster/taxa_turismo.py` com `--aplica` regrava o `dateModified` das páginas com a data do dia. Sem apuração nova, desfazer com `git checkout`.
