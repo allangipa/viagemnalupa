@@ -1131,3 +1131,47 @@ footer.rodape a:focus-visible{outline-color:#FFB703}
   line-clamp:3; overflow:hidden; flex:0 0 auto; padding-bottom:0; margin-bottom:1rem;
   font-size:.95rem; line-height:1.5}
 .dest .paginas{margin-top:auto}
+
+/* ============================================================
+   Interior dos guias: a ficha de cada ponto — 6/dez/2026
+   Terceira leva da comparacao visual. So CSS: vale para os guias
+   gerados e para os feitos a mao, sem tocar no texto de nenhum.
+
+   O que muda: nome do ponto e preco maiores, numero do ponto em
+   distintivo, texto dos campos em 16 px (era 15), mais respiro entre
+   os campos, e o link "Pagina completa do ingresso" vira botao com
+   margem (ele encostava na borda do cartao).
+
+   Apagar este bloco devolve o desenho anterior.
+   ============================================================ */
+.ponto{border-radius:var(--raio); box-shadow:var(--sombra)}
+.ponto-topo{padding:1.25rem 1.4rem; align-items:center}
+.ponto-id{align-items:center; gap:.95rem}
+.ponto h3{font-size:clamp(1.3rem,1.1rem+.9vw,1.75rem); line-height:1.12}
+.ponto .tag{display:block; margin-top:.3rem}
+.ponto-id .num{display:inline-flex; align-items:center; justify-content:center;
+  width:2.3rem; height:2.3rem; border-radius:50%; background:#0B1622; color:#FFB703;
+  font-size:.86rem; font-weight:600}
+.preco-val{font-size:1.65rem; font-weight:600}
+.preco-nota{font-size:.82rem; max-width:22rem; text-align:right}
+.foto{padding:1.2rem 1.4rem}
+.ponto-mais{padding:0 1.4rem; margin:1rem 0 .3rem !important; max-width:none}
+.ponto-mais a{display:inline-flex; align-items:center; gap:.45rem; padding:.55rem 1rem;
+  border:1px solid var(--ambar); border-radius:999px; font-weight:600;
+  font-size:.9rem; line-height:1.3}
+.ponto-mais a::after{content:"\2192"; flex:none}
+.ponto-mais a:hover{background:#FFB703; border-color:#FFB703; color:#0B1622;
+  text-decoration:none}
+.campo-l{padding:1.05rem 1.4rem; gap:0 1.5rem}
+.rot{font-size:.76rem; color:var(--gelo); opacity:.72; padding-top:.3rem}
+.val{font-size:1rem; line-height:1.65}
+@media (max-width:44rem){
+  .ponto-topo{align-items:flex-start}
+  .preco{align-items:flex-start}
+  .preco-nota{text-align:left}
+  .campo-l{gap:.35rem; padding:1rem 1.15rem}
+  .foto{padding:1rem 1.15rem}
+  .ponto-mais{padding:0 1.15rem}
+  .ponto-mais a{border-radius:var(--raio)}
+  .rot{font-size:.78rem; padding-top:0}
+}
